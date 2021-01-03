@@ -4,7 +4,7 @@ I'm using this to act as an information source for all the various rules changes
 
 Read more about our systems here.
 
-Death
-Resting
-Familiars and Companions
-E6 Levelling System
+* Death
+* Resting
+* Familiars and Companions
+* E6 Levelling System

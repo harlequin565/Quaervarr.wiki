@@ -3,7 +3,7 @@
 * About Quaervarr
 
 # Custom Rules
-* Death
+[Death](https://github.com/harlequin565/Quaervarr/wiki/Death)
 * Resting
 * Familiars & Companions
 * Spell Changes

@@ -18,8 +18,22 @@ The level cap is 6. Building for a prestige class, or specific high level build 
 ## Alignment
 Any alignment is fine as long as it is well played. Bear in mind that the central hub (Quaervarr) is a good aligned area so be aware that once your Evil character is "outed" they will no longer be allowed in the town limits. En ex Quaervarr player wrote a great treatise on playing evil in the resources section.
 
-## Abilities
-This really should just be a section about "roleplaying Charisma 8". If you have a below average attribute, please make it a disadvantage.
+## Attributes
+_(Or, "choosing 8")_
+
+My main issue with low attributes is seeing a half-orc character with low mental stats and high physical stats that can tank through pretty much everything on the server (and does so). When it then comes time to RP, the player then RP's "themselves", i.e. they are polite, intelligent and personable. 
+
+An 8 applies a negative penalty to any skills attempted with that attribute, so in pure game mechanics the attribute is poor enough to make skills associated with that attibute harder. I'm fully aware of how bad the D&D system is for doing this, but for the sake of argument, that's how it is. 
+
+If any of your attibutes have a negative modifier (9 or less) then that attribute is deficient in some way. The lower you go, the more deficient it is. Fact. 
+
+Now onto the more difficult point of playing that stat. Most attributes don't need to be played low, because that negative penalty affects either combat or skills. At it's most base, Low STR = less chance to hit = poor in HtH combat & less carrying capacity. 
+
+A low Charisma is not penalised in game as the other attributes are, which make it an ideal target for reduction when selecting attributes. That is why there is more focus on this attribute, and a need for you as a player to prove to us as DM's that you didn't just choose it to get an extra point in other attributes (often STR). We see 8 charisma a LOT. Most half orcs and dwarves have it, at least half the fighter classes have it. Only occasionally do we see any evidence of the low score in a description, or through roleplay. That is why I'm wittering on about it here. 
+
+Having a CHA of 8 should represent the same disadvantage as having a STR of 8. After all, you get the extra points to put where you want. Going back to my Champions days, a disadvantage that doesn't disadvantage you isn't worth any limitation. If you have a Charisma of 8, it must be limiting in some way to your character. Be that through RP or not. That is what I look for when judging whether it is being played well. There is not as much call to ask for RP of (for example) STR 8, as the character is already limited by carrying capacity and combat impairment. Rarely do we see CON, WIS, or DEX of 8, and all my experiences of people with 8 INT indicates it is fairly easy (with the reduction in skill points) to RP. 
+
+In other words, if you don't think you can show (through RP) that you have a low charisma, then allocate a 10-11 to the attribute. 
 
 ## Feats & Skills
 The following feats & skills have no in-game use currently.

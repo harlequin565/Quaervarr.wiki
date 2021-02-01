@@ -1,5 +1,5 @@
 # Getting Started
-Creating a Character
-About Quaervarr
+* Creating a Character
+* About Quaervarr
 
 # Custom Rules

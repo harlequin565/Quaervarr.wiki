@@ -2,7 +2,7 @@
 
 This section is intended as a guide to the deities of Faerun to allow the player to better play a worshipper of that deity. Further reference material can be found in the Forgotten Realms campaign Guide or the Faiths and Pantheons sourcebook. Material here is taken from the Faiths and Pantheons book. Deities coloured blue are particularly prevalent in the Moonwood and Quaervarr.
 
-Major Deities of Faerun
+## Major Deities of Faerun
 
 ### Azuth
 * The High One, The Patron Of Mages, The Lord Of Spells
@@ -17,95 +17,95 @@ Major Deities of Faerun
 * Other Info - Azuth's clergy are mostly wizards and monks, though multiclassed clerics are not uncommon. Known as the Magistrati, they tend to dress in elaborate impractical clothing with large hats and collars.
 
 
-Bane
-The Black Hand, The Black Lord, The Lord of Darkness
-Symbol - Green rays squaeezed forth from a black fist
-Alignment - Lawful Evil
-Portfolio - Strife, Hatred, Tyranny, Fear.
-Worshippers - Conquerors, Evil fighters of any profession, Tyrants &amp; wizards.
-Cleric Alignment - Lawful Neutral, Lawful Evil, Neutral Evil
-Domains - Evil, Destruction, Hatred, Law, Tyranny.
-Favoured Weapon - The Morningstar
-Dogma - Serve no one but Bane. Fear him always and make others fear him even more than you do. Defy Bane and die. 
-Other Info - Bane\'s tyranny is known throughout the continent, and it his face that is seen as the face of evil.
+### Bane
+* The Black Hand, The Black Lord, The Lord of Darkness
+* Symbol - Green rays squaeezed forth from a black fist
+* Alignment - Lawful Evil
+* Portfolio - Strife, Hatred, Tyranny, Fear.
+* Worshippers - Conquerors, Evil fighters of any profession, Tyrants &amp; wizards.
+* Cleric Alignment - Lawful Neutral, Lawful Evil, Neutral Evil
+* Domains - Evil, Destruction, Hatred, Law, Tyranny.
+* Favoured Weapon - The Morningstar
+* Dogma - Serve no one but Bane. Fear him always and make others fear him even more than you do. Defy Bane and die. 
+* Other Info - Bane\'s tyranny is known throughout the continent, and it his face that is seen as the face of evil.
 
 
-Chauntea
-The Great Mother, The Grain Goddess, The Earthmother
-Symbol - Blooming rose on a sunburst wreath of golden grain.
-Alignment - Neutral Good
-Portfolio - Agriculture, Plants cultivated by humans, Farmers, Gardners &amp; Summer.
-Worshippers - Peasants, Indentured servants, Druids, Farmers &amp; Gardeners.
-Cleric Alignment - Chaotic Good, Lawful Good, Neutral Good, Neutral.
-Domains - Animal, Earth, Good, Plant, Protection, Renewal.
-Favoured Weapon - Scythe
-Dogma - Growing and reaping are part of the natural cycle of life. Destruction for no purpose is anathema. Let no day pass in which you have not helped a living thing flourish. Nurture, tend and plant wherever possible.
-Other Info - Many of her clergy are also farmers and/or gardeners. Clerics sometimes multiclass as rangers or druids. 
+### Chauntea
+* The Great Mother, The Grain Goddess, The Earthmother
+* Symbol - Blooming rose on a sunburst wreath of golden grain.
+* Alignment - Neutral Good
+* Portfolio - Agriculture, Plants cultivated by humans, Farmers, Gardners &amp; Summer.
+* Worshippers - Peasants, Indentured servants, Druids, Farmers &amp; Gardeners.
+* Cleric Alignment - Chaotic Good, Lawful Good, Neutral Good, Neutral.
+* Domains - Animal, Earth, Good, Plant, Protection, Renewal.
+* Favoured Weapon - Scythe
+* Dogma - Growing and reaping are part of the natural cycle of life. Destruction for no purpose is anathema. Let no day pass in which you have not helped a living thing flourish. Nurture, tend and plant wherever possible.
+* Other Info - Many of her clergy are also farmers and/or gardeners. Clerics sometimes multiclass as rangers or druids. 
 
 
-Cyric
-The Prince of Lies, The Dark Sun, the Black Sun
-Symbol - White jawless skull on a black or purple sunburst.
-Alignment - Chaotic Evil
-Portfolio - Murder, Lies, Intrigue, Deception and Illusion
-Worshippers - Power hungry humans, former worshippers of Bane, Baal and Mhyrkul
-Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil
-Domains - Chaos, Destruction, Evil, Illusion, Trickery.
-Favoured Weapon - Longsword
-Dogma - Death to all those who oppose Cyric. Battle against clergy of other faiths for they are false prophets. Break not into open rebellion for the marching armies force the false deities into action.
-Other Info - Due to the madness of Cyric spreading different teachings, many clergy follow different path, which may sometimes put them at odds with each other. Cyric\'s temples are festering sores of evil varying widely in appearance and reflecting the deities chaotic nature.
+### Cyric
+* The Prince of Lies, The Dark Sun, the Black Sun
+* Symbol - White jawless skull on a black or purple sunburst.
+* Alignment - Chaotic Evil
+* Portfolio - Murder, Lies, Intrigue, Deception and Illusion
+* Worshippers - Power hungry humans, former worshippers of Bane, Baal and Mhyrkul
+* Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil
+* Domains - Chaos, Destruction, Evil, Illusion, Trickery.
+* Favoured Weapon - Longsword
+* Dogma - Death to all those who oppose Cyric. Battle against clergy of other faiths for they are false prophets. Break not into open rebellion for the marching armies force the false deities into action.
+* Other Info - Due to the madness of Cyric spreading different teachings, many clergy follow different path, which may sometimes put them at odds with each other. Cyric\'s temples are festering sores of evil varying widely in appearance and reflecting the deities chaotic nature.
 
 
-[color=blue:14fe09c81c]Eilistraee[/color:14fe09c81c] [url=http://www.wizards.com/default.asp?x=dnd/ex/20020503a]More Info[/url]
-The Dark Maiden, The Lady of the Dance
-Symbol - Female drow dancing with a sword in front of a full moon.
-Alignment - Chaotic Good
-Portfolio - Song, Beauty, Dance, Swordwork, Hunting, Moonlight.
-Worshippers - Good aligned drow, HUnters, Surface-dwelling elves.
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-Domains - Chaos, Charm, Drow, Elf, Good, Moon, Portal.
-Favoured Weapon - Bastard Sword
-Dogma - Be always kind, except in battle with evil, Encourage happiness everywhere. Promote harmony between races. Befriend strangers, shelter those without homes and feed the hungry.
-Other Info - Little known and poorly understood church, promoting harmony between races and understanding of those with differences (such as the drow). All worshippers nurture beauty, music, craft and song.
+### Eilistraee (Not unusual in this area)
+* The Dark Maiden, The Lady of the Dance
+* Symbol - Female drow dancing with a sword in front of a full moon.
+* Alignment - Chaotic Good
+* Portfolio - Song, Beauty, Dance, Swordwork, Hunting, Moonlight.
+* Worshippers - Good aligned drow, HUnters, Surface-dwelling elves.
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
+* Domains - Chaos, Charm, Drow, Elf, Good, Moon, Portal.
+* Favoured Weapon - Bastard Sword
+* Dogma - Be always kind, except in battle with evil, Encourage happiness everywhere. Promote harmony between races. Befriend strangers, shelter those without homes and feed the hungry.
+* Other Info - Little known and poorly understood church, promoting harmony between races and understanding of those with differences (such as the drow). All worshippers nurture beauty, music, craft and song.
 
 
-Gond
-The Wonderbringer, The Lord of all Smiths
-Symbol - A wooden cog with four spokes
-Alignment - Neutral
-Portfolio - Artifice, Craft, Construction, Smithwork.
-Worshippers - Blacksmiths, Crafters, Engineers, Gnomes, Inventors, Woodworkers
-Cleric Alignment - Any
-Domains - Craft, Earth, Fire, Knowledge, Metal, Planning.
-Favoured Weapon - Warhammer
-Dogma - Talk is for others, while those that serve Gond - do. Become skilled at making things, and encourage new ways of doing things.
-Other Info - Most clergy are also master-craftsmen in some regard.
+### Gond
+* The Wonderbringer, The Lord of all Smiths
+* Symbol - A wooden cog with four spokes
+* Alignment - Neutral
+* Portfolio - Artifice, Craft, Construction, Smithwork.
+* Worshippers - Blacksmiths, Crafters, Engineers, Gnomes, Inventors, Woodworkers
+* Cleric Alignment - Any
+* Domains - Craft, Earth, Fire, Knowledge, Metal, Planning.
+* Favoured Weapon - Warhammer
+* Dogma - Talk is for others, while those that serve Gond - do. Become skilled at making things, and encourage new ways of doing things.
+* Other Info - Most clergy are also master-craftsmen in some regard.
 
 
-Helm
-The Watcher, The Vigilant One
-Symbol - Staring eye with a blue pupil on a war gauntlet.
-Alignment - Lawful Neutral
-Portfolio - Guardians, Protectors, Protection
-Worshippers - Explorers, Fighters, Guards, Mercinaries, Paladins
-Cleric Alignment - Any lawful
-Domains - Law, Planning, Protection, Strength
-Favoured Weapon - Bastard Sword
-Dogma - Be Vigilant. Stand, wait and watch carefully. Protect the weak, poor, injured and young and do not sacrifice them for yourself.
-Other Info - The ultimate guardian. The church is organised into a military hierarchy. 
+### Helm
+* The Watcher, The Vigilant One
+* Symbol - Staring eye with a blue pupil on a war gauntlet.
+* Alignment - Lawful Neutral
+* Portfolio - Guardians, Protectors, Protection
+* Worshippers - Explorers, Fighters, Guards, Mercinaries, Paladins
+* Cleric Alignment - Any lawful
+* Domains - Law, Planning, Protection, Strength
+* Favoured Weapon - Bastard Sword
+* Dogma - Be Vigilant. Stand, wait and watch carefully. Protect the weak, poor, injured and young and do not sacrifice them for yourself.
+* Other Info - The ultimate guardian. The church is organised into a military hierarchy. 
 
 
-Ilmater
-The Crying God, The Broken God
-Symbol - Pair of white hands bound at the wrist with a red cord.
-Alignment - Lawful Good
-Portfolio - Endurance, Suffering, Martyrdom, Perseverance.
-Worshippers - The lame, the oppressed, the poor, monks, paladins, serfs and slaves.
-Cleric Alignment - lawful Good, Lawful Neutral, Neutral Good.
-Domains - Good, Healing, Law, Strength, Suffering.
-Favoured Weapon - The open hand (unarmed strike)
-Dogma - Help all who hurt, no matter who they are. The true holy take on the suffering of others.  If you suffer in his name, Ilmater is there to support you. Emphasize the spiritual nature of life over the existence of the physical body.
-Other Info - Ilmatari share all they have with those who are less fortunate
+### Ilmater
+* The Crying God, The Broken God
+* Symbol - Pair of white hands bound at the wrist with a red cord.
+* Alignment - Lawful Good
+* Portfolio - Endurance, Suffering, Martyrdom, Perseverance.
+* Worshippers - The lame, the oppressed, the poor, monks, paladins, serfs and slaves.
+* Cleric Alignment - lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Good, Healing, Law, Strength, Suffering.
+* Favoured Weapon - The open hand (unarmed strike)
+* Dogma - Help all who hurt, no matter who they are. The true holy take on the suffering of others.  If you suffer in his name, Ilmater is there to support you. Emphasize the spiritual nature of life over the existence of the physical body.
+* Other Info - Ilmatari share all they have with those who are less fortunate
 
 
 Kelemvor

@@ -12,4 +12,4 @@
 * The E6 System
 * [Custom Items](https://github.com/harlequin565/Quaervarr/wiki/Custom-Items-&-Housing)
 
-# Background Information
+# Resources

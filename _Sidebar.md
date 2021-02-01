@@ -8,3 +8,5 @@
 * [Familiars & Companions](https://github.com/harlequin565/Quaervarr/wiki/Familiars-&-Companions)
 * Spell Changes
 * The E6 System
+
+# Background Information

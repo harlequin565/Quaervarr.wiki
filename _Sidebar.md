@@ -13,4 +13,5 @@
 * [Custom Items](https://github.com/harlequin565/Quaervarr/wiki/Custom-Items-&-Housing)
 
 # Resources
+* [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities)
 * [Lycanthropy](https://github.com/harlequin565/Quaervarr/wiki/Lycanthropy)

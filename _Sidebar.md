@@ -1,7 +1,7 @@
 # Getting Started
+* [About The Server](https://github.com/harlequin565/Quaervarr/wiki/About-Quaervarr)
 * [Server Rules](https://github.com/harlequin565/Quaervarr/wiki/Rules)
 * [Creating a Character](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character)
-* [About The Server](https://github.com/harlequin565/Quaervarr/wiki/About-Quaervarr)
 * [Roleplaying Advice](https://github.com/harlequin565/Quaervarr/wiki/Roleplaying)
 
 # Custom Rules

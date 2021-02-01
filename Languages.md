@@ -15,84 +15,82 @@ Feats and other innate bonusses that increase base Lore ranks can also be applie
  
 ### Major Languages of Faerun
 
-  Language - Abyssal, spoken everywhere The language of demons 
+Abyssal, spoken everywhere The language of demons
 
+Aglarondan, spoken in Aglarond, Altumbel
 
-  Language - Aglarondan, spoken in Aglarond, Altumbel
+Alzhedo, spoken in Calimshan
 
+Celestial, spoken everywhere. A musical language spoken by extra-planar creatures
 
-  Language - Alzhedo, spoken in Calimshan
+Chessentan, spoken in Chessenta
 
-  Language - Celestial, spoken everywhere. A musical language spoken by extra-planar creatures 
+Chondathan, spoken in Amn, Chondath, Cormyr, The Dalelands, The Dragon Coast, The Civilised North, Sembia, The Silver Marches, The Sword Coast, Tethyr, Waterdeep, The Western Heartlands, The Vilhon Reach.
 
-  Language - Chessentan, spoken in Chessenta 
+Chultan, spoken in Chult
 
-  Language - Chondathan, spoken in Amn, Chondath, Cormyr, The Dalelands, The Dragon Coast, The Civilised North, Sembia, The Silver Marches, The Sword Coast, Tethyr, Waterdeep, The Western Heartlands, The Vilhon Reach.
+Common, spoken everywhere
 
-  Language - Chultan, spoken in Chult 
+Damaran, spoken in Damara, The Great Dale, Impiltur, The Moonsea, Narfell, Thesk, Vaasa, The Vast.
 
-  Language - Common, spoken everywhere
+Dambrathan, spoken in Dambrath
 
-  Language - Damaran, spoken in Damara, The Great Dale, Impiltur, The Moonsea, Narfell, Thesk, Vaasa, The Vast. 
+Draconic, spoken everywhere The language of Kobolds, Troglodytes, Lizardfolk and Dragons
 
-  Language - Dambrathan, spoken in Dambrath 
+Druidic, spoken by Druids ONLY
 
-  Language - Draconic, spoken everywhere The language of Kobolds, Troglodytes, Lizardfolk and Dragons 
+Durpari, spoken in Durpar, Estagund, Var, Veldorn
 
-  Language - Druidic, spoken by Druids ONLY 
+Dwarven, spoken everywhere
 
-  Language - Durpari, spoken in Durpar, Estagund, Var, Veldorn
+Elven, spoken everywhere
 
-  Language - Dwarven, spoken everywhere 
+Gnome, spoken everywhere
 
-  Language - Elven, spoken everywhere 
+Goblin, spoken everywhere
 
-  Language - Gnome, spoken everywhere 
+Giant, spoken everywhere
 
-  Language - Goblin, spoken everywhere 
+Gnoll, spoken everywhere
 
-  Language - Giant, spoken everywhere 
+Halfling, spoken everywhere
 
-  Language - Gnoll, spoken everywhere 
+Halruaan, spoken in Halruaa, Nimbral
 
-  Language - Halfling, spoken everywhere 
+Infernal, spoken everywhere. The language of Devils and Lawful Evil outsiders
 
-  Language - Halruaan, spoken in Halruaa, Nimbral
+Illuskan, spoken in Luskan, Mintarn, The Moonshae's, The Savage North, Ruathym, The Uthgardt Barbarians.
 
-  Language - Infernal, spoken everywhere. The language of Devils and Lawful Evil outsiders 
+Lantanese, spoken in Lantan
 
-  Language - Illuskan, spoken in Luskan, Mintarn, The Moonshae\'s, The Savage North, Ruathym, The Uthgardt Barbarians.
+Midani, spoken in Zakhara, The Bedine
 
-  Language - Lantanese, spoken in Lantan
+Mulhorandi, spoken in Mulhorand, Murghom, Semphar
 
-  Language - Midani, spoken in Zakhara, The Bedine 
+Nexalan, spoken in Maztica
 
-  Language - Mulhorandi, spoken in Mulhorand, Murghom, Semphar 
+Orc, spoken everywhere
 
-  Language - Nexalan, spoken in Maztica 
+Rashemi, spoken in Rashemen
 
-  Language - Orc, spoken everywhere  
+Serusan, spoken in The Inner Sea aquatic trade language
 
-  Language - Rashemi, spoken in Rashemen 
+Shaaran, spoken in The Lake Of Steam, Lapaliiya, Sespech, The Shar.
 
-  Language - Serusan, spoken in The Inner Sea aquatic trade language 
+Shou, spoken in Kara-Tur
 
-  Language - Shaaran, spoken in The Lake Of Steam, Lapaliiya, Sespech, The Shar.
+Sylvan, spoken everywhere The language of Dryads, Brownies and Leprechauns
 
-  Language - Shou, spoken in Kara-Tur
+Tashalan, spoken in Black Jungle, Mhair Jungle, Samarach, Tashalar, Thindol.
 
-  Language - Sylvan, spoken everywhere The language of Dryads, Brownies and Leprechauns 
+Tuigan, spoken in The Hordelands
 
-  Language - Tashalan, spoken in Black Jungle, Mhair Jungle, Samarach, Tashalar, Thindol.
+Turmic, spoken in Turmish
 
-  Language - Tuigan, spoken in The Hordelands 
+Uluik, spoken in The Great Glacier
 
-  Language - Turmic, spoken in Turmish 
+Uncercommon, spoken in The Underdark. A trade language of the Drow and Mind Flayers
 
-  Language - Uluik, spoken in The Great Glacier 
+Universal Sign, spoken everywhere. For those that do not have the means to speak, this language is a simple series of hand gestures, and is no substitute for the complex languages of Thieves Cant etc.
 
-  Language - Uncercommon, spoken in The Underdark. A trade language of the Drow and Mind Flayers
-
-  Language - Universal Sign, spoken everywhere. For those that do not have the means to speak, this language is a simple series of hand gestures, and is no substitute for the complex languages of Thieves Cant etc.
-
-  Language - Untheric, spoken in Unther
+Untheric, spoken in Unther

@@ -277,352 +277,345 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Other Info - A severe god, dedicated to maintaining the balance, and opposed to the infection of civilisation - be it agriculture or logging.
 
 
-Sune
-Firehair, Lady Firehair
-Symbol - Face of a red haired, ivory skinned, beautiful woman.
-Alignment - Chaotic Good
-Portfolio - Beauty, Love, Passion.
-Worshippers - Lovers, Artists, Half-Elves, Adventurers.
-Cleric Alignment - Any good and Chaotic Neutral.
-Domains - Chaos, Charm, Good, Protection.
-Favoured Weapon - Whip
-Dogma - Beauty is more than skin deep. Believe in romance and true love will win overall. Love none more than yourself and the Lady Firehair. Seek to awaken love in others. 
-Other Info - Sunites are hedonists, and believers in the love conquers all methodology.
+### Sune
+* Firehair, Lady Firehair
+* Symbol - Face of a red haired, ivory skinned, beautiful woman.
+* Alignment - Chaotic Good
+* Portfolio - Beauty, Love, Passion.
+* Worshippers - Lovers, Artists, Half-Elves, Adventurers.
+* Cleric Alignment - Any good and Chaotic Neutral.
+* Domains - Chaos, Charm, Good, Protection.
+* Favoured Weapon - Whip
+* Dogma - Beauty is more than skin deep. Believe in romance and true love will win overall. Love none more than yourself and the Lady Firehair. Seek to awaken love in others. 
+* Other Info - Sunites are hedonists, and believers in the love conquers all methodology.
 
 
-Talos
-The Destroyer, The Storm Lord
-Symbol - An explosive lightning strike
-Alignment - Chaotic Evil
-Portfolio - Storms, Destruction, Rebellion, Earthquakes.
-Worshippers - Barbarians, Fighters, Druids, Half-Orcs.
-Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil.
-Domains - Chaos, Destruction, Evil, Fire, Storm.
-Favoured Weapon - Spear
-Dogma - Grab what you can - when you can for Talos may take you at any time. Preach the might of Talos, and walk unafraid in storms, earthquakes and other disasters for Talos will protect you. Pray often and at length to avoid testing his fury.
-Other Info - The church of Talos is almost certainly despised as their clerics often fetch naught but destruction.
+### Talos
+* The Destroyer, The Storm Lord
+* Symbol - An explosive lightning strike
+* Alignment - Chaotic Evil
+* Portfolio - Storms, Destruction, Rebellion, Earthquakes.
+* Worshippers - Barbarians, Fighters, Druids, Half-Orcs.
+* Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil.
+* Domains - Chaos, Destruction, Evil, Fire, Storm.
+* Favoured Weapon - Spear
+* Dogma - Grab what you can - when you can for Talos may take you at any time. Preach the might of Talos, and walk unafraid in storms, earthquakes and other disasters for Talos will protect you. Pray often and at length to avoid testing his fury.
+* Other Info - The church of Talos is almost certainly despised as their clerics often fetch naught but destruction.
 
 
-Tempus
-The Lord of Battles, Foehammer
-Symbol - A blazing silver sword on a blood red shield.
-Alignment - Chaotic Neutral
-Portfolio - War, Batle, Warriors.
-Worshippers - Warriors, Fighters, Barbarians, Rangers, Half-Orcs.
-Cleric Alignment - Any Chaotic.
-Domains - Chaos, Protection, Strength, War.
-Favoured Weapon - Battleaxe.
-Dogma - War is a natural force that aids all equally. Tempus helps the deserving warrior win battles. Retreat fvrom hopeless battles, but never avoid battle. Remember the dead that fell before you. Do not wage war recklessly.
-Other Info - Tempus governs the tide of war and dispenses favour to both sides on a whim. 
+### Tempus
+* The Lord of Battles, Foehammer
+* Symbol - A blazing silver sword on a blood red shield.
+* Alignment - Chaotic Neutral
+* Portfolio - War, Batle, Warriors.
+* Worshippers - Warriors, Fighters, Barbarians, Rangers, Half-Orcs.
+* Cleric Alignment - Any Chaotic.
+* Domains - Chaos, Protection, Strength, War.
+* Favoured Weapon - Battleaxe.
+* Dogma - War is a natural force that aids all equally. Tempus helps the deserving warrior win battles. Retreat fvrom hopeless battles, but never avoid battle. Remember the dead that fell before you. Do not wage war recklessly.
+* Other Info - Tempus governs the tide of war and dispenses favour to both sides on a whim. 
 
 
-Torm
-The True, The True Deity, The Loyal Fury
-Symbol - Right hand gauntlet held upright with palm forward.
-Alignment - Lawful Good
-Portfolio - Duty, Loyalty, Obedience, Paladins
-Worshippers - Paladins, Heores, Good fighters and warriors, Guardians &amp; Knights.
-Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
-Domains - Good, Healing, Law Protection, Strength.
-Favoured Weapon - Greatsword.
-Dogma - Salvation may be found through service. Strive to maintain law and order. Stand ever alert against corruption. Your fourfold duties are to Faith, Family, Masters, and all good beings of Faeurn.
-Other Info - The patron of paladins and the enemy of corruption &amp; evil. 
+### Torm
+* The True, The True Deity, The Loyal Fury
+* Symbol - Right hand gauntlet held upright with palm forward.
+* Alignment - Lawful Good
+* Portfolio - Duty, Loyalty, Obedience, Paladins
+* Worshippers - Paladins, Heores, Good fighters and warriors, Guardians &amp; Knights.
+* Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Good, Healing, Law Protection, Strength.
+* Favoured Weapon - Greatsword.
+* Dogma - Salvation may be found through service. Strive to maintain law and order. Stand ever alert against corruption. Your fourfold duties are to Faith, Family, Masters, and all good beings of Faeurn.
+* Other Info - The patron of paladins and the enemy of corruption & evil. 
 
 
-Tymora
-Lady Luck, The Lady Who Smiles, Our Smiling Lady
-Symbol - Silver coin with Tymora\'s face surrounded by shamrocks.
-Alignment - Chaotic Good
-Portfolio - Good fortune, Skill, Victory, Adventurers.
-Worshippers - Rogues, Gamblers, Adventurers, Harpers, Halflings.
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good
-Domains - Chaos, Luck, Good, Protection, Travel.
-Favoured Weapon - Shuriken.
-Dogma - One should be bold, for to be bold is to live. A beave heart and a willingness to take risks beat out a carefully wrought plan nine times out of ten. Place yourself in the hands of fate and trust to your own luck.
-Other Info - Clerics of Tymora favour gaiety and spontaneity, believing those who enjoy the greatest fortune take the greatest risks.
+### Tymora
+* Lady Luck, The Lady Who Smiles, Our Smiling Lady
+* Symbol - Silver coin with Tymora's face surrounded by shamrocks.
+* Alignment - Chaotic Good
+* Portfolio - Good fortune, Skill, Victory, Adventurers.
+* Worshippers - Rogues, Gamblers, Adventurers, Harpers, Halflings.
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good
+* Domains - Chaos, Luck, Good, Protection, Travel.
+* Favoured Weapon - Shuriken.
+* Dogma - One should be bold, for to be bold is to live. A beave heart and a willingness to take risks beat out a carefully wrought plan nine times out of ten. Place yourself in the hands of fate and trust to your own luck.
+* Other Info - Clerics of Tymora favour gaiety and spontaneity, believing those who enjoy the greatest fortune take the greatest risks.
 
 
-Tyr
-The Even Handed, The Maimed God, the Just God
-Symbol - Balanced scales resting on a Warhammer.
-Alignment - Lawful Good
-Portfolio - Justice
-Worshippers - Paladins, Judges, Magistrates, Lawyers.
-Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
-Domains - Good, Knowledge, Law Retribution.
-Favoured Weapon - Longsword
-Dogma - Reveal the truth, punish the guilty, right the wrong and always be true to your actions. Uphold the law wherever you go, and punish those who do wrong under those laws. Keep records and be vigilant in your observations so that you may detect those who plan injustices. Deliver vengeance to the guilty for those that can not deliver it themselves.
-Other Info - Tyrans never enforce a law that can be shown to be unjust within the eyes of the church. 
+### Tyr
+* The Even Handed, The Maimed God, the Just God
+* Symbol - Balanced scales resting on a Warhammer.
+* Alignment - Lawful Good
+* Portfolio - Justice
+* Worshippers - Paladins, Judges, Magistrates, Lawyers.
+* Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Good, Knowledge, Law Retribution.
+* Favoured Weapon - Longsword
+* Dogma - Reveal the truth, punish the guilty, right the wrong and always be true to your actions. Uphold the law wherever you go, and punish those who do wrong under those laws. Keep records and be vigilant in your observations so that you may detect those who plan injustices. Deliver vengeance to the guilty for those that can not deliver it themselves.
+* Other Info - Tyrans never enforce a law that can be shown to be unjust within the eyes of the church. 
 
 
-Umberlee
-The Bitch Queen, The Queen of the Depths.
-Symbol - Blue-green wave curling left and right.
-Alignment - Chaotic Evil
-Portfolio - Oceans, Currents, Waves, Sea.
-Worshippers - Sailors, Coastal Dwellers.
-Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil
-Domains - Chaos, Destruction, Evil, Ocean, Storm, Water.
-Favoured Weapon - Trident
-Dogma - The sea is a savage place, and those travelling upon it had best be willing to pay the price for challenging Umberlee\'s domain. Fair offerings bear fair winds to sea travellers. 
-Other Info - 
+### Umberlee
+* The Bitch Queen, The Queen of the Depths.
+* Symbol - Blue-green wave curling left and right.
+* Alignment - Chaotic Evil
+* Portfolio - Oceans, Currents, Waves, Sea.
+* Worshippers - Sailors, Coastal Dwellers.
+* Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil
+* Domains - Chaos, Destruction, Evil, Ocean, Storm, Water.
+* Favoured Weapon - Trident
+* Dogma - The sea is a savage place, and those travelling upon it had best be willing to pay the price for challenging Umberlee's domain. Fair offerings bear fair winds to sea travellers. 
+* Other Info - 
 
 
-[color=blue:14fe09c81c]Uthgar[/color:14fe09c81c]
-The Battle Father, The Father of the Uthgardt
-Symbol - The individual beast totem spirit.
-Alignment - Chaotic Neutral
-Portfolio - Physical Strength
-Worshippers - Uthgardt barbarians, Barbarians.
-Cleric Alignment - Varies with beast totem.
-Domains - Animal, Chaos, Retribution, Strength, War.
-Favoured Weapon - Battleaxe
-Dogma - Civilisation is weakness, Men should fight, hunt and raid from the weak to provide for their wives and families. Family is sacred and its bond is not cast aside.
-Other Info - Totem Alignments - Black Lion (CG), Black Raven (CE), Blue Bear (CE), Elk (CN), Grey Wolf (CN), Great Worm (CG), Griffon (N), Red Tiger (CN), Sky Pony (CN), Tree Ghost (NG).
+### Uthgar (Prevalent in the mountains to the north of the Moonwood)
+* The Battle Father, The Father of the Uthgardt
+* Symbol - The individual beast totem spirit.
+* Alignment - Chaotic Neutral
+* Portfolio - Physical Strength
+* Worshippers - Uthgardt barbarians, Barbarians.
+* Cleric Alignment - Varies with beast totem.
+* Domains - Animal, Chaos, Retribution, Strength, War.
+* Favoured Weapon - Battleaxe
+* Dogma - Civilisation is weakness, Men should fight, hunt and raid from the weak to provide for their wives and families. Family is sacred and its bond is not cast aside.
+* Other Info - Totem Alignments - Black Lion (CG), Black Raven (CE), Blue Bear (CE), Elk (CN), Grey Wolf (CN), Great Worm (CG), Griffon (N), Red Tiger (CN), Sky Pony (CN), Tree Ghost (NG).
 
 
-Waukeen
-The Merchants Friend
-Symbol - Bright gold coin with Waukeens symbol facing left.
-Alignment - Neutral
-Portfolio - Trade, Money, Wealth.
-Worshippers - Merchants, Traders, The Wealthy.
-Cleric Alignment - Any Neutral
-Domains - Knowledge, Protection, Travel, Trade.
-Favoured Weapon - Nunchaku
-Dogma - Trade is the best road to enrichment. Destry no trade goods and raise no restriction to trade. Give money freely to beggars and businesses as the more coin everyone has, the greater the urge to spend and trade rather than hoard. The bold find gold, the careful keep it, and the timid yield it up.
-Other Info - 
+### Waukeen
+* The Merchants Friend
+* Symbol - Bright gold coin with Waukeens symbol facing left.
+* Alignment - Neutral
+* Portfolio - Trade, Money, Wealth.
+* Worshippers - Merchants, Traders, The Wealthy.
+* Cleric Alignment - Any Neutral
+* Domains - Knowledge, Protection, Travel, Trade.
+* Favoured Weapon - Nunchaku
+* Dogma - Trade is the best road to enrichment. Destry no trade goods and raise no restriction to trade. Give money freely to beggars and businesses as the more coin everyone has, the greater the urge to spend and trade rather than hoard. The bold find gold, the careful keep it, and the timid yield it up.
+* Other Info - 
 
 
-[size=16:14fe09c81c]Other Deities of Faerun[/size:14fe09c81c]
+## Other Deities of Faerun
 
-Not a complete list. For a full and complete reference, the Faiths &amp; Pantheons book should be consulted.
+Not a complete list. For a full and complete reference, the Faiths & Pantheons book should be consulted.
 
-
-Beshaba
-The Maid of misfortune, Lady Doom
-Symbol - Black antlers on a red field.
-Alignment - Chaotic Evil
-Portfolio - Random mischief, Misfortune, Bad luck, accidents.
-Worshippers - Assasins, Gamblers, Rogues, Sadists.
-Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil.
-Domains - Chaos, Fate, Evil, Luck, Trickery.
-Favoured Weapon - The scourge.
-Dogma - Bad things happen to everyone, and only by following Besheba may one limit the effects. Whatever happens it can only get worse. Too much good luck is a bad thing, and to even it out, the wise should plan to undermine the fortunate.
-Other Info - Spiteful, petty and malicious, Besheba is feared far more than she is worshipped.
-
-
-Finder Wyvernspur
-The Nameless Bard
-Symbol - White harp on a grey circle.
-Alignment - Chaotic Neutral
-Portfolio - Cycle of life, the transformation of art.
-Worshippers - Artists, Bards.
-Cleric Alignment - Any Chaotic.
-Domains - Chaos, Charm, Renewal.
-Favoured Weapon - Bastard Sword.
-Dogma - Art that must remain unchanged is a sign of stagnation and spiritual rot. Art has the power to influence people and politics. Art and expression should be encouraged in all.
-Other Info - Wyvernspur was a founder member of the Harpers.
+### Beshaba
+* The Maid of misfortune, Lady Doom
+* Symbol - Black antlers on a red field.
+* Alignment - Chaotic Evil
+* Portfolio - Random mischief, Misfortune, Bad luck, accidents.
+* Worshippers - Assasins, Gamblers, Rogues, Sadists.
+* Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil.
+* Domains - Chaos, Fate, Evil, Luck, Trickery.
+* Favoured Weapon - The scourge.
+* Dogma - Bad things happen to everyone, and only by following Besheba may one limit the effects. Whatever happens it can only get worse. Too much good luck is a bad thing, and to even it out, the wise should plan to undermine the fortunate.
+* Other Info - Spiteful, petty and malicious, Besheba is feared far more than she is worshipped.
 
 
-[color=blue:14fe09c81c]Gwaeron Windstrom[/color:14fe09c81c]
-The Master of Tracking, The Tracker who never goes astray.
-Symbol - White star and a brown paw print.
-Alignment - Neutral Good
-Portfolio - Tracking, Rangers of the North
-Worshippers - Druids, Rangers, Troll Hunters.
-Cleric Alignment - Any Good.
-Domains - Animal, Good, Knowledge, Plant, Travel.
-Favoured Weapon - Greatsword.
-Dogma - Intelligent beings can live in harmony with the wild without the destruction of one in the name of the other. Embrace the wild and fear it not, because the wild ways are the good ways. Live as one with the woods, and teach others how to do so. Punish those that hunt for sport or cruelty.
-Other Info - The patron of the rangers of the north. Many shrines to Gwaeron are alongside the larger shrines to Mielikki.
+### Finder Wyvernspur
+* The Nameless Bard
+* Symbol - White harp on a grey circle.
+* Alignment - Chaotic Neutral
+* Portfolio - Cycle of life, the transformation of art.
+* Worshippers - Artists, Bards.
+* Cleric Alignment - Any Chaotic.
+* Domains - Chaos, Charm, Renewal.
+* Favoured Weapon - Bastard Sword.
+* Dogma - Art that must remain unchanged is a sign of stagnation and spiritual rot. Art has the power to influence people and politics. Art and expression should be encouraged in all.
+* Other Info - Wyvernspur was a founder member of the Harpers.
 
 
-[color=blue:14fe09c81c]Lurue[/color:14fe09c81c]
-The Unicorn, The Unicorn Queen, The Queen of Talking Beasts
-Symbol - Silver horned unicorn head before a crescent moon.
-Alignment - Chaotic Good
-Portfolio - Talking beasts, Intelligent non-humanoid creatures.
-Worshippers - Druids, Outcasts, rangers, Travellers, Unicorn Riders.
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-Domains - Animal, Chaos, Good, Healing.
-Favoured Weapon - Spear
-Dogma - Life is to be relished and lived with laughter. Everyone, no matter how unique is to be praised for their strengths and comforted for their weaknesses.
-Other Info - Daughter of Selune, Lurue serves Mielikki as an ally and works closely with Gwaeron Windstrom
+### Gwaeron Windstrom (Prevalent in the Moonwood)
+* The Master of Tracking, The Tracker who never goes astray.
+* Symbol - White star and a brown paw print.
+* Alignment - Neutral Good
+* Portfolio - Tracking, Rangers of the North
+* Worshippers - Druids, Rangers, Troll Hunters.
+* Cleric Alignment - Any Good.
+* Domains - Animal, Good, Knowledge, Plant, Travel.
+* Favoured Weapon - Greatsword.
+* Dogma - Intelligent beings can live in harmony with the wild without the destruction of one in the name of the other. Embrace the wild and fear it not, because the wild ways are the good ways. Live as one with the woods, and teach others how to do so. Punish those that hunt for sport or cruelty.
+* Other Info - The patron of the rangers of the north. Many shrines to Gwaeron are alongside the larger shrines to Mielikki.
 
 
-Sharess
-The Dancing lady, The Mother of Cats
-Symbol - Feminine lips.
-Alignment - Chaotic Good
-Portfolio - Hedonism, Sensual Fulfillment, Cats.
-Worshippers - Bards, Hedonists, Sensualists
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-Domains - Chaos, Charm, Good, Travel, Trickery.
-Favoured Weapon - Claw Bracer
-Dogma - Life is to be lived to its fullest, in decadent sensual fulfillment of yourselves and others. Pleasure is to be sought at every opportunity, and life is to be lived as one endless revel. 
-Other Info - A fickle, flighty deity.
+### Lurue (Not unusual in the Moonwood)
+* The Unicorn, The Unicorn Queen, The Queen of Talking Beasts
+* Symbol - Silver horned unicorn head before a crescent moon.
+* Alignment - Chaotic Good
+* Portfolio - Talking beasts, Intelligent non-humanoid creatures.
+* Worshippers - Druids, Outcasts, rangers, Travellers, Unicorn Riders.
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
+* Domains - Animal, Chaos, Good, Healing.
+* Favoured Weapon - Spear
+* Dogma - Life is to be relished and lived with laughter. Everyone, no matter how unique is to be praised for their strengths and comforted for their weaknesses.
+* Other Info - Daughter of Selune, Lurue serves Mielikki as an ally and works closely with Gwaeron Windstrom
 
 
-[color=blue:14fe09c81c]Velsharoon[/color:14fe09c81c]
-The Vaunted, The Archmage of Necromancy, Lord of the Forsaken Crypt.
-Symbol - A crowned laughing lich skull on a solid black hexagon.
-Alignment - Neutral Evil
-Portfolio - Necromancy, Evil liches, Undeath.
-Worshippers - Liches, Necromancers, Seekers of Immortality through undeath.
-Cleric Alignment - Chaotic Neutral, Lawful Neutral, Neutral Evil
-Domains - Death, Evil, magic, Undeath.
-Favoured Weapon - Quarterstaff
-Dogma - Life and death are the twin faces of eternal existence. To surrender to one is to resign oneself to obscurity. True power lies in the twilight zone between life and death. Knowledge is power, and knowledge of life and death brings power over all beings - living and unliving.
-Other Info - 
+### Sharess
+* The Dancing lady, The Mother of Cats
+* Symbol - Feminine lips.
+* Alignment - Chaotic Good
+* Portfolio - Hedonism, Sensual Fulfillment, Cats.
+* Worshippers - Bards, Hedonists, Sensualists
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
+* Domains - Chaos, Charm, Good, Travel, Trickery.
+* Favoured Weapon - Claw Bracer
+* Dogma - Life is to be lived to its fullest, in decadent sensual fulfillment of yourselves and others. Pleasure is to be sought at every opportunity, and life is to be lived as one endless revel. 
+* Other Info - A fickle, flighty deity.
 
 
-[size=14:14fe09c81c]Dwarven Specific Deities[/size:14fe09c81c]
+### Velsharoon
+* The Vaunted, The Archmage of Necromancy, Lord of the Forsaken Crypt.
+* Symbol - A crowned laughing lich skull on a solid black hexagon.
+* Alignment - Neutral Evil
+* Portfolio - Necromancy, Evil liches, Undeath.
+* Worshippers - Liches, Necromancers, Seekers of Immortality through undeath.
+* Cleric Alignment - Chaotic Neutral, Lawful Neutral, Neutral Evil
+* Domains - Death, Evil, magic, Undeath.
+* Favoured Weapon - Quarterstaff
+* Dogma - Life and death are the twin faces of eternal existence. To surrender to one is to resign oneself to obscurity. True power lies in the twilight zone between life and death. Knowledge is power, and knowledge of life and death brings power over all beings - living and unliving.
+* Other Info - 
 
 
-Clangeddin Silverbeard
-Father of Battle, The Lord of the Twin Axes, The Rock of Battle.
-Symbol - Two crossed battleaxes
-Alignment - Lawful Good
-Portfolio - Battle, War, Valour, Honour, Bravery.
-Worshippers - Dwarves, Fighters, Monks, Paladins, Soldiers.
-Cleric Alignment - Lawful Good, lawful Neutral, Neutral Good.
-Domains - Dwarf, Good, Law, Strength, War.
-Favoured Weapon - Battleaxe
-Dogma - The finest hours of dwarvenkind come in the thrusts and feints of war. Revel in the challenge of a good fight.
-Other Info - 
+## Dwarven Specific Deities
+
+### Clangeddin Silverbeard
+* Father of Battle, The Lord of the Twin Axes, The Rock of Battle.
+* Symbol - Two crossed battleaxes
+* Alignment - Lawful Good
+* Portfolio - Battle, War, Valour, Honour, Bravery.
+* Worshippers - Dwarves, Fighters, Monks, Paladins, Soldiers.
+* Cleric Alignment - Lawful Good, lawful Neutral, Neutral Good.
+* Domains - Dwarf, Good, Law, Strength, War.
+* Favoured Weapon - Battleaxe
+* Dogma - The finest hours of dwarvenkind come in the thrusts and feints of war. Revel in the challenge of a good fight.
+* Other Info - 
 
 
-Gorm Gulthyn
-Fire Eyes, The Lord of the Bronze Mask, The Eternally Vigilant.
-Symbol - Shining bronze mask with eyeholes of flame.
-Alignment - Lawful Good
-Portfolio - Guardian of all dwarves, Defence, Watchfulness.
-Worshippers - Dwarves, Fighters.
-Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
-Domains - Dwarf, Good, Law Protection, War.
-Favoured Weapon - Battleaxe
-Dogma - Never waver in your duty. Defend, protect and keep safe all dwarves from the hostile forces of the outside world. 
-Other Info - 
+### Gorm Gulthyn
+* Fire Eyes, The Lord of the Bronze Mask, The Eternally Vigilant.
+* Symbol - Shining bronze mask with eyeholes of flame.
+* Alignment - Lawful Good
+* Portfolio - Guardian of all dwarves, Defence, Watchfulness.
+* Worshippers - Dwarves, Fighters.
+* Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Dwarf, Good, Law Protection, War.
+* Favoured Weapon - Battleaxe
+* Dogma - Never waver in your duty. Defend, protect and keep safe all dwarves from the hostile forces of the outside world. 
+* Other Info - 
 
 
-Moradin
-The Soul Forger, The Dwarf Father, All-Father.
-Symbol - Hammer and anvil.
-Alignment - Lawful Good.
-Portfolio - Dwarves, Creation, Smithing, Protection, Metalcraft, Stonework.
-Worshippers - Dwarves, Engineers, Fighters, Miners, Smiths.
-Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
-Domains - Craft, Dwarf, Earth, Good, Law, Protection.
-Favoured Weapon - Warhammer
-Dogma - Moradin is the father and creator of the dwarven race. Wisdom is derived from life, and tempered with experience. Advance the dwarven race in all areas of life. Found new kingdoms and clan lands, defending existing ones from all threats.
-Other Info - 
+### Moradin
+* The Soul Forger, The Dwarf Father, All-Father.
+* Symbol - Hammer and anvil.
+* Alignment - Lawful Good.
+* Portfolio - Dwarves, Creation, Smithing, Protection, Metalcraft, Stonework.
+* Worshippers - Dwarves, Engineers, Fighters, Miners, Smiths.
+* Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Craft, Dwarf, Earth, Good, Law, Protection.
+* Favoured Weapon - Warhammer
+* Dogma - Moradin is the father and creator of the dwarven race. Wisdom is derived from life, and tempered with experience. Advance the dwarven race in all areas of life. Found new kingdoms and clan lands, defending existing ones from all threats.
+* Other Info - 
 
-Thard Harr
-Lord of the Jungle Deeps
-Symbol - Two crossed gauntlets
-Alignment - Chaotic Good
-Portfolio - Wild dwarves, Jungle, Survival, Hunting.
-Worshippers - Druids, Jungle inhabitants, Rangers, Wild dwarves.
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-Domains - Animal, Chaos, Dwarf, Good, Plant.
-Favoured Weapon - Spiked Gauntlet
-Dogma - Like the great tigers of the jungle, be wary of all beasts no matter how many legs they have. Live in harmony with nature and seek the protection of the Lord of the Jungle Deep.
-Other Info - Rare to find non-Wild dwarf worshippers.
-
-
+### Thard Harr
+* Lord of the Jungle Deeps
+* Symbol - Two crossed gauntlets
+* Alignment - Chaotic Good
+* Portfolio - Wild dwarves, Jungle, Survival, Hunting.
+* Worshippers - Druids, Jungle inhabitants, Rangers, Wild dwarves.
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
+* Domains - Animal, Chaos, Dwarf, Good, Plant.
+* Favoured Weapon - Spiked Gauntlet
+* Dogma - Like the great tigers of the jungle, be wary of all beasts no matter how many legs they have. Live in harmony with nature and seek the protection of the Lord of the Jungle Deep.
+* Other Info - Rare to find non-Wild dwarf worshippers.
 
 
-[size=14:14fe09c81c]Elven Specific Deities[/size:14fe09c81c]
+## Elven Specific Deities
+
+### Corellon Latherian
+* The creator of the Elves, The First of the Seldarine, The Coronal of Arvandor.
+* Symbol - Crescent Moon
+* Alignment - Chaotic Good
+* Portfolio - Magic, Music, Art, Craft, War, Elves, Poetry, Bards.
+* Worshippers - Artisans, Artists, Bards, Fighters, Rangers, Poets, Sorcerers.
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
+* Domains - Chaos, Elf, Good, Magic, Protection, War.
+* Favoured Weapon - Longsword
+* Dogma - The elves are the wardens and sculptors of magic\'s endless mysteries. Ward against those that destroy that which they canno create. Be ever vigilant against the return of the banished darkness.
+* Other Info - The leader of the elven Panthoen and it is said the elven race sprang from his blood. He embodies the highest ideals of elvenkind.
+
+### Erevan Ilesere
+* The Chameleon, The Fey Jester.
+* Symbol - Starbusrt with asymmetrical rays
+* Alignment - Chaotic Neutral
+* Portfolio - Mischief, Change, Rogues.
+* Worshippers - Bards, Elves, Revellers, Rogues, Sorcerers &amp; Tricksters.
+* Cleric Alignment - Chaotic Good, Chaotic Neutral, Chaotic Evil
+* Domains - Chaos, Elf, Luck, Tirckery
+* Favoured Weapon - Shortsword
+* Dogma - Change &amp; excitement are the spice of life. Live on the edge, unbound by the constraints of society. 
+* Other Info - Wild, mischevous and independant.
 
 
-Corellon Latherian
-The creator of the Elves, The First of the Seldarine, The Coronal of Arvandor.
-Symbol - Crescent Moon
-Alignment - Chaotic Good
-Portfolio - Magic, Music, Art, Craft, War, Elves, Poetry, Bards.
-Worshippers - Artisans, Artists, Bards, Fighters, Rangers, Poets, Sorcerers.
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-Domains - Chaos, Elf, Good, Magic, Protection, War.
-Favoured Weapon - Longsword
-Dogma - The elves are the wardens and sculptors of magic\'s endless mysteries. Ward against those that destroy that which they canno create. Be ever vigilant against the return of the banished darkness.
-Other Info - The leader of the elven Panthoen and it is said the elven race sprang from his blood. He embodies the highest ideals of elvenkind.
-
-Erevan Ilesere
-The Chameleon, The Fey Jester.
-Symbol - Starbusrt with asymmetrical rays
-Alignment - Chaotic Neutral
-Portfolio - Mischief, Change, Rogues.
-Worshippers - Bards, Elves, Revellers, Rogues, Sorcerers &amp; Tricksters.
-Cleric Alignment - Chaotic Good, Chaotic Neutral, Chaotic Evil
-Domains - Chaos, Elf, Luck, Tirckery
-Favoured Weapon - Shortsword
-Dogma - Change &amp; excitement are the spice of life. Live on the edge, unbound by the constraints of society. 
-Other Info - Wild, mischevous and independant.
+### Fenmarel Mestarinen (Not unusual in the Moonwood)
+* The Lone Wolf.
+* Symbol - Pair of elven eyes in the darkness.
+* Alignment - Chaotic Neutral.
+* Portfolio - Feral elves, Outcasts, Rangers, Scapegoats.
+* Worshippers - Druids, Elves, Outcasts, Rangers, Rogues, Spies, Wild Elves.
+* Cleric Alignment - Any Chaotic
+* Domains - Animal, Chaos, Elf, plant, Travel.
+* Favoured Weapon - Dagger
+* Dogma - The world is harsh. Rely not on others, but instead upon camouflage, deception and secrecy. Follow the way of the lone wolf, for his is the way of self-sufficiency.
+* Other Info - 
 
 
-[color=blue:14fe09c81c]Fenmarel Mestarine[/color:14fe09c81c]
-The Lone Wolf.
-Symbol - Pair of elven eyes in the darkness.
-Alignment - Chaotic Neutral.
-Portfolio - Feral elves, Outcasts, Rangers, Scapegoats.
-Worshippers - Druids, Elves, Outcasts, Rangers, Rogues, Spies, Wild Elves.
-Cleric Alignment - Any Chaotic
-Domains - Animal, Chaos, Elf, plant, Travel.
-Favoured Weapon - Dagger
-Dogma - The world is harsh. Rely not on others, but instead upon camouflage, deception and secrecy. Follow the way of the lone wolf, for his is the way of self-sufficiency.
-Other Info - 
+### Rillifane Rallathil (Common in the Moonwood)
+* The Leaflord
+* Symbol - Oak Tree
+* Alignment - Chaotic Good
+* Portfolio - Woodlands, nature, Wild Elves, Druids.
+* Worshippers - Druids, Rangers, Wild Elves.
+* Cleric Alignment - Chaotic Neutral, Chaotic Good, Neutral Good.
+* Domains - Chaos, Elf, Good, Plant, Protection.
+* Favoured Weapon - Quarterstaff
+* Dogma - The great oak draws all its energy from the living creatures of the world. Live in harmony with the natural world. Defend the great forests from those that would ravage its riches.
+* Other Info - 
+
+### Sheverash
+* The Black Archer, The Night Hunter.
+* Symbol - Broken arrow above a teardrop.
+* Alignment - Chaotic Neutral.
+* Portfolio - Hatred of Drow, Vengeance, Crusade, Loss.
+* Worshippers - Elves, Fighters, Hunters, Rangers, Soldiers, Sorcerers.
+* Cleric Alignment - Any Chaotic
+* Domains - Chaos, Elf, Retribution, War.
+* Favoured Weapon - Longbow.
+* Dogma - The greatest enemy of the elves is Lolth. The greatest enemy of the fair folk is the Drow. Redemption may only be achieved by their utter destruction. Hunt fearlessly.
+* Other Info - 
 
 
-[color=blue:14fe09c81c]Rillifane Rallathil[/color:14fe09c81c]
-The Leaflord
-Symbol - Oak Tree
-Alignment - Chaotic Good
-Portfolio - Woodlands, nature, Wild Elves, Druids.
-Worshippers - Druids, Rangers, Wild Elves.
-Cleric Alignment - Chaotic Neutral, Chaotic Good, Neutral Good.
-Domains - Chaos, Elf, Good, Plant, Protection.
-Favoured Weapon - Quarterstaff
-Dogma - The great oak draws all its energy from the living creatures of the world. Live in harmony with the natural world. Defend the great forests from those that would ravage its riches.
-Other Info - 
+## Halfling Specific Deities
 
+### Arvoreen
+* The Defender, The Wary Sword.
+* Symbol - Two crossed short swords
+* Alignment - Lawful Good
+* Portfolio - Defence, law, Vigilance, Halfling, Warriors, Duty.
+* Worshippers - Halflings, Fighters, paladins, Rangers, Soldiers, Warriors.
+* Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Good, Halfling, law, Protection, War.
+* Favoured Weapon - Shortsword
+* Dogma - Vigilance against attack prtects the community, seek out allies, no matter how unorthadox. Put down danger before allowing it a chance to rear its head.
+* Other Info - Very serious outlook for a halfling pantheon.
 
-[color=blue:14fe09c81c]Sheverash[/color:14fe09c81c]
-The Black Archer, The Night Hunter.
-Symbol - Broken arrow above a teardrop.
-Alignment - Chaotic Neutral.
-Portfolio - Hatred of Drow, Vengeance, Crusade, Loss.
-Worshippers - Elves, Fighters, Hunters, Rangers, Soldiers, Sorcerers.
-Cleric Alignment - Any Chaotic
-Domains - Chaos, Elf, Retribution, War.
-Favoured Weapon - Longbow.
-Dogma - The greatest enemy of the elves is Lolth. The greatest enemy of the fair folk is the Drow. Redemption may only be achieved by their utter destruction. Hunt fearlessly.
-Other Info - 
-
-
-[size=14:14fe09c81c]Halfling Specific Deities[/size:14fe09c81c]
-
-
-Arvoreen
-The Defender, The Wary Sword.
-Symbol - Two crossed short swords
-Alignment - Lawful Good
-Portfolio - Defence, law, Vigilance, Halfling, Warriors, Duty.
-Worshippers - Halflings, Fighters, paladins, Rangers, Soldiers, Warriors.
-Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
-Domains - Good, Halfling, law, Protection, War.
-Favoured Weapon - Shortsword
-Dogma - Vigilance against attack prtects the community, seek out allies, no matter how unorthadox. Put down danger before allowing it a chance to rear its head.
-Other Info - Very serious outlook for a halfling pantheon.
-
-Yondalla
-The Lord of Earth, The Black Hound
-Symbol - Cornucopia on a shield
-Alignment - Lawful Good
-Portfolio - Protection, Halflings, Security, Leadership, Wisdom, Creation, Family, Tradition.
-Worshippers - Children, Leaders, Paladins, Parents, Halflings.
-Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
-Domains - Family, Good, Halfling, Law, Protection.
-Favoured Weapon - Shortsword
-Dogma - Treasure your family, for your children are your future. Lead through example, knowing the activities of those you lead so you can shoulder the burden if neccessary. Care for the aged and weak.
-Other Info - The creator of the halfling raceINSERT INTO phpbb_gen_posts_text (post_id, bbcode_uid, post_subject, post_text) VALUES('57', '14fe09c81c', 'Deities', '[size=18:14fe09c81c]Deities of Faerun[/size:14fe09c81c]
+### Yondalla
+* The Lord of Earth, The Black Hound
+* Symbol - Cornucopia on a shield
+* Alignment - Lawful Good
+* Portfolio - Protection, Halflings, Security, Leadership, Wisdom, Creation, Family, Tradition.
+* Worshippers - Children, Leaders, Paladins, Parents, Halflings.
+* Cleric Alignment - Lawful Good, Lawful Neutral, Neutral Good.
+* Domains - Family, Good, Halfling, Law, Protection.
+* Favoured Weapon - Shortsword
+* Dogma - Treasure your family, for your children are your future. Lead through example, knowing the activities of those you lead so you can shoulder the burden if neccessary. Care for the aged and weak.
+* Other Info - The creator of the halfling race

@@ -6,7 +6,7 @@
 * [Death](https://github.com/harlequin565/Quaervarr/wiki/Death)
 * [Resting](https://github.com/harlequin565/Quaervarr/wiki/Resting)
 * [Familiars & Companions](https://github.com/harlequin565/Quaervarr/wiki/Familiars-&-Companions)
-* Spell Changes
+* [Other Gameplay Tweaks](https://github.com/harlequin565/Quaervarr/wiki/Other-Tweaks)
 * The E6 System
 
 # Background Information

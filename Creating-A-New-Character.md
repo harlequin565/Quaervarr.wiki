@@ -16,7 +16,7 @@ With a level cap of 6 it may be tempting to multiclass to "spread the love". Som
 The level cap is 6. Building for a prestige class, or specific high level build is not going to work the same on this server. If you like to pre-build your character, I suggest reading through the detailed E6 rules.
 
 ## Alignment
-Any alignment is fine as long as it is well played. Bear in mind that the central hub (Quaervarr) is a good aligned area so be aware that once your Evil character is "outed" they will no longer be allowed in the town limits. En ex QUaervarr player wrote a great treatise on playing evil in the resources section.
+Any alignment is fine as long as it is well played. Bear in mind that the central hub (Quaervarr) is a good aligned area so be aware that once your Evil character is "outed" they will no longer be allowed in the town limits. En ex Quaervarr player wrote a great treatise on playing evil in the resources section.
 
 ## Abilities
 This really should just be a section about "roleplaying Charisma 8". If you have a below average attribute, please make it a disadvantage.

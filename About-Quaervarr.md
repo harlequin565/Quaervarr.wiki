@@ -12,4 +12,4 @@ This is a slow progress world. Magic items will rarely be seen above +1 in power
 
 This is also a roleplaying PW. Death has meaning, combat is dangerous and not simply a case of rest & repeat. This server will not be for everyone.
 
-This server was built by ex-Vast players in 2004. It ran through to 2006 and has remained on a hard-drive ever since.
+This server was built by ex-Vast players in 2004. It ran through to 2006 and has remained on a hard-drive until the author discovered NWN was available on Steam! He duested off an old copy of the module and got to work updating it for a new audience.

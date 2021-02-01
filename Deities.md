@@ -1,6 +1,6 @@
 # Deities of Faerun
 
-This section is intended as a guide to the deities of Faerun to allow the player to better play a worshipper of that deity. Further reference material can be found in the Forgotten Realms campaign Guide or the Faiths and Pantheons sourcebook. Material here is taken from the Faiths and Pantheons book. Deities coloured blue are particularly prevalent in the Moonwood and Quaervarr.
+This section is intended as a guide to the deities of Faerun to allow the player to better play a worshipper of that deity. Further reference material can be found in the Forgotten Realms campaign Guide or the Faiths and Pantheons sourcebook. Material here is taken from the Faiths and Pantheons book. Some deities are noted as being prevalent in the Moonwood.
 
 ## Major Deities of Faerun
 

@@ -1,4 +1,4 @@
-# Familiars
+## # Familiars
 The following familiars are available. 
 
 * Bat
@@ -14,7 +14,7 @@ The following familiars are available.
 Should your familiar be killed, you will need to make a Fortitude save vs a DC of 15 to avoid losing 200 XP. After that, you will need to visit a Wizard NPC to get the neccessary (expensive) materials to allow you to resummon your familiar. A DM can also give you a token to allow you to resummon a familiar.
 
 
-# Animal Companions
+## # Animal Companions
 Druids and rangers have the following HCR style limitations on which animals they can summon
 
 * Badger - No limit

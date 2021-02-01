@@ -18,3 +18,4 @@
 * [The Silver Marches](https://github.com/harlequin565/Quaervarr/wiki/The-Silver-Marches)
 * [Quaervarr](https://github.com/harlequin565/Quaervarr/wiki/Quaervarr)
 * [Lycanthropy](https://github.com/harlequin565/Quaervarr/wiki/Lycanthropy)
+* [Playing Evil](https://github.com/harlequin565/Quaervarr/wiki/Playing-Evil)

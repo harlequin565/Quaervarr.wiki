@@ -15,6 +15,7 @@
 # Resources
 * [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities)
 * [Languages](https://github.com/harlequin565/Quaervarr/wiki/Languages)
+* [E6 Details](https://github.com/harlequin565/Quaervarr/wiki/E6-Details)
 * [The Silver Marches](https://github.com/harlequin565/Quaervarr/wiki/The-Silver-Marches)
 * [Quaervarr](https://github.com/harlequin565/Quaervarr/wiki/Quaervarr)
 * [Lycanthropy](https://github.com/harlequin565/Quaervarr/wiki/Lycanthropy)

@@ -13,7 +13,7 @@ Feel free to use custom portraits. There will be a Discord post where you may po
 ## Class
 With a level cap of 6 it may be tempting to multiclass to "spread the love". Some Feats will only be available to those people who have taken all 6 levels in one class (Capstone Feats) and some will require a minimum number of levels as a certain class ("Feat needs 4 levels of Rogue" for example). 
 
-The level cap is 6. Building for a prestige class, or specific high level build is not going to work the same on this server. If you like to pre-build your character, I suggest reading through the detailed E6 rules.
+The level cap is 6. Building for a prestige class, or specific high level build is not going to work the same on this server. If you like to pre-build your character, I suggest reading through the [detailed E6 rules.](https://github.com/harlequin565/Quaervarr/wiki/E6-Details).
 
 ## Alignment
 Any alignment is fine as long as it is well played. Bear in mind that the central hub (Quaervarr) is a good aligned area so be aware that once your Evil character is "outed" they will no longer be allowed in the town limits. En ex Quaervarr player wrote a great treatise on playing evil in the resources section.

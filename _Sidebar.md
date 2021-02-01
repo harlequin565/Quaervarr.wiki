@@ -8,5 +8,6 @@
 * [Familiars & Companions](https://github.com/harlequin565/Quaervarr/wiki/Familiars-&-Companions)
 * [Other Gameplay Tweaks](https://github.com/harlequin565/Quaervarr/wiki/Other-Tweaks)
 * The E6 System
+* [Custom Items](https://github.com/harlequin565/Quaervarr/wiki/Custom-Items-&-Housing)
 
 # Background Information

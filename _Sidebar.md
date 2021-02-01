@@ -9,7 +9,7 @@
 * [Resting](https://github.com/harlequin565/Quaervarr/wiki/Resting)
 * [Familiars & Companions](https://github.com/harlequin565/Quaervarr/wiki/Familiars-&-Companions)
 * [Other Gameplay Tweaks](https://github.com/harlequin565/Quaervarr/wiki/Other-Tweaks)
-* The E6 System
+* [About the E6 System](https://github.com/harlequin565/Quaervarr/wiki/E6)
 * [Custom Items](https://github.com/harlequin565/Quaervarr/wiki/Custom-Items-&-Housing)
 
 # Resources

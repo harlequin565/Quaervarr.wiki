@@ -2,7 +2,7 @@ Quaervarr is a Neverwinter Nights persistent world (PW). It requires only the la
 
 This wiki is a repository of information. If you want to stay up to date with what's happening, we're on Discord [here](https://discord.gg/gwWBwpdhQm).
 
-The PW is set in Quaervarr which is a small village in the Moonwood. The Moonwood is a forest to the North West of the Faerunian map, close to the Silver Marches. The nearest city is Silverymoon. Have a look in the Resources section of this wiki for more background to the area.
+The PW is set in Quaervarr which is a small village in the Moonwood. The Moonwood is a forest to the North West of the Faerunian map, within the Silver Marches. The nearest city is Silverymoon. Have a look in the Resources section of this wiki for more background to the area.
 
 This is not a sprawling module with many towns and cities to explore. The main exploration will be the Moonwood itself and the stories of the NPCs (and PCs!) who populate the local area.
 

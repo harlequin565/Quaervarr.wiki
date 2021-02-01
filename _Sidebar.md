@@ -14,4 +14,5 @@
 
 # Resources
 * [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities)
+* [Languages](https://github.com/harlequin565/Quaervarr/wiki/Languages)
 * [Lycanthropy](https://github.com/harlequin565/Quaervarr/wiki/Lycanthropy)

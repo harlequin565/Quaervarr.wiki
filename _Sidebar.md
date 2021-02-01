@@ -1,6 +1,6 @@
 # Getting Started
 * [Creating a Character](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character)
-* About Quaervarr
+* [About The Server](https://github.com/harlequin565/Quaervarr/wiki/About-Quaervarr)
 
 # Custom Rules
 * [Death](https://github.com/harlequin565/Quaervarr/wiki/Death)

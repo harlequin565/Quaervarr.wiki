@@ -1,5 +1,7 @@
 Quaervarr is a Neverwinter Nights persistent world (PW). It requires only the latest version of NWN with the expansions, as well as the latest Community Expansion Pack. Both NWN and the CEP can be obtained on Steam. If you have a non-steam version of the game, the CEP can be obtained [here](https://neverwintervault.org/cep).
 
+This wiki is a repository of information. If you want to stay up to date with what's happening, we're on Discord [here](https://discord.gg/gwWBwpdhQm).
+
 The PW is set in Quaervarr which is a small village in the Moonwood. The Moonwood is a forest to the North West of the Faerunian map, close to the Silver Marches. The nearest city is Silverymoon. Have a look in the Resources section of this wiki for more background to the area.
 
 This is not a sprawling module with many towns and cities to explore. The main exploration will be the Moonwood itself and the stories of the NPCs (and PCs!) who populate the local area.

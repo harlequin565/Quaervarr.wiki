@@ -1,9 +1,9 @@
 # Getting Started
-* Creating a Character
+* [Creating a Character](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character)
 * About Quaervarr
 
 # Custom Rules
-[Death](https://github.com/harlequin565/Quaervarr/wiki/Death)
+* [Death](https://github.com/harlequin565/Quaervarr/wiki/Death)
 * Resting
 * Familiars & Companions
 * Spell Changes

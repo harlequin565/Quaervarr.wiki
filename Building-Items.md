@@ -1,6 +1,6 @@
-You will need to follow the instructions for adding the CEP v2 to the module you are using to create your items otherwise the palette gets messed up. Instructions are on this page.
+You will need to follow the instructions for adding the CEP v2 to the module you are using to create your items otherwise the palette gets messed up. Instructions are on [this page](http://neverwinternights.info/cc_bighaks.htm#CEP). Be sure to follow the instructions "for builders".
 
-When building an item for the module, please ensure it has a unique tag and resref. See build tips for more information and for free 2 letter prefixes.
+When building an item for the module, please ensure it has a unique tag and resref. See [build tips](https://github.com/harlequin565/Quaervarr/wiki/Basic-Building-Tips) for more information and for free 2 letter prefixes.
 
 When you have built the item, put it in the palette in the following location... This will make it much easier to import into the module, will prevent nasty over-writes, and make it easy for a DM to find your stuff.
 

@@ -16,11 +16,15 @@ For a...
 * Custom Player Weapons : CEP 2 Custom Palette / Henchmen Gear / Magic
 * Custom Player Misc Items : CEP 2 Custom Palette / Henchmen Gear / Melee
 
+***
+
 * Custom NPC (Good) : CEP 2 Custom Palette / DM Specific / NPCs / Custom 1
 * Custom NPC (Evil) : CEP 2 Custom Palette / DM Specific / NPCs / Custom 2
 * Custom NPC (Neutral) : CEP 2 Custom Palette / DM Specific / NPCs / Custom 3
 * Custom NPC Book : Custom / Misc / Books (Item name begins "About" then NPC name, e.g. "About Asia")
 * Custom NPC Clothing : Custom / Armor / Appropriate cateogry (Item name begins "NPC" e.g. "NPC Asia's Clothes"
+
+***
 
 * Custom Lycan : Custom/Special/Custom 1 
 * Custom Spider : Custom/Special/Custom 2

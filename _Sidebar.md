@@ -22,3 +22,4 @@
 * [Playing Evil](https://github.com/harlequin565/Quaervarr/wiki/Playing-Evil)
 
 # Building
+* [Building Items](https://github.com/harlequin565/Quaervarr/wiki/Building-Items)

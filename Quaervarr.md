@@ -1,5 +1,3 @@
-Quaervarr
-
 _The following information is for all players, and supercedes any information found in the Forgotten Realms campaign setting, the Silver Marches sourcebook, and any other official source material._
 
 Population - 20(ish). Mix of elves, half-elves and humans.

@@ -22,4 +22,5 @@
 * [Playing Evil](https://github.com/harlequin565/Quaervarr/wiki/Playing-Evil)
 
 # Building
+* [Basic Building Tips](https://github.com/harlequin565/Quaervarr/wiki/Basic-Building-Tips)
 * [Building Items](https://github.com/harlequin565/Quaervarr/wiki/Building-Items)

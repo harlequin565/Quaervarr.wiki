@@ -1,7 +1,13 @@
 A spreadsheet overview of all the Enhancements can be found here (link tba).
 
-### Feats
-At this moment, all Feats cost 5,000xp. Some Feats may have pre-requisites, but none are "more expensive"
+### Weapon Feats
+There are a some feats associated with weapons. These feats include Weapon Focus, Weapon Specialisation (+Epic version), Improved Critical, and Weapon of Choice. It's not my intention to build all these for every weapon initially, but to add them over time as players need them. If you want you weapon added, please ask on the Discord. Current weapon trainers for these feats are:
+* Galnar (Quaervarr Forge) : Axes
+* Quaros (His house in Quaervarr) : Long Blades
+* Jacob (Whistling Stag) : Short Blades
+* Amenia (Oak House) : Bows
+* Birt (Quaervarr Crypt) : Monk weapons
+* Geth (His house in Quaervarr) : Blunt
 
 ### Skill Increases
 A character can increase any skill by +1 for 5,000 xp. There are other ways to boost skills more effectively with Feats but once those are all chosen, this might be all that remains. For skills that cannot be used unskilled (Perform, Open Lock, Disarm Trap, Pick Pocket, Animal Empathy) the PC must already have 1 rank in this skill

@@ -9,6 +9,8 @@ For a...
 * DM Item/Tool : Custom / Plot 
 * Unique quest/plot item : Custom / Tutorial
 
+***
+
 * Custom Player Clothing : CEP 2 Custom Palette / Henchmen Gear / Bard
 * Custom Player Armour/Shields : CEP 2 Custom Palette / Henchmen Gear / Cleric
 * Custom Player Weapons : CEP 2 Custom Palette / Henchmen Gear / Magic

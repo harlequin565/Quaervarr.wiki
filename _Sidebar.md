@@ -11,6 +11,7 @@
 * [Other Gameplay Tweaks](https://github.com/harlequin565/Quaervarr/wiki/Other-Tweaks)
 * [About the E6 System](https://github.com/harlequin565/Quaervarr/wiki/E6)
 * [Custom Items](https://github.com/harlequin565/Quaervarr/wiki/Custom-Items-&-Housing)
+* [Prestige Classes](https://github.com/harlequin565/Quaervarr/wiki/Prestige-Classes)
 
 # Resources
 * [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities)

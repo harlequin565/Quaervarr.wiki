@@ -9,7 +9,7 @@ The following prefixes are taken...
 * Harlequin: hq_
 * Generic Scripts: gs_
 * HCR Scripts: hc_
-* DMFI Stuff dm_
+* DMFI Stuff dm_ and DMFI_
 * E6 System: e6_
 * Jon K: jk_
 * ATynam: ty_

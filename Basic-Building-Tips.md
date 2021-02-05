@@ -8,7 +8,7 @@ The following prefixes are taken...
 * Ultramoose: rk_
 * Harlequin: hq_
 * Generic Scripts: gs_
-* HCR "Borrowed" Scripts: hc_
+* HCR Scripts: hc_
 * DMFI Stuff dm_
 * E6 System: e6_
 * Jon K: jk_

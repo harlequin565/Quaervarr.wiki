@@ -12,3 +12,5 @@ We have 6 prestige classes here.
 Each player character can only pick one PrC. Once you "buy" your first PrC Enhancement, you are locked in to that class. You cannot (for example) buy a Harper Enhancement and then go and buy a Nightblade enhancement.
 
 As of writing (Feb 21) there are no pre-requisites for each PrC. Feats contained within the PrC may have pre-reqs, but the classes themselves don't.
+
+If you want to know which feats are available to each PrC, the E6 Enhancement Sheet has all the details.

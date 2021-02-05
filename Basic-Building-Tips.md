@@ -19,7 +19,7 @@ The following prefixes are taken...
 
 ### General 
 * When creating an area, make sure the tag & resref are changed from default. This is easily done by calling the area "hq_house1" when you create it. This defaults hq_house1 to be the tagname, resref and area name. Its easy to change the area name. 
-* Go into Proprties/Advanced and change the Load Screen to something other than random 
+* Go into Properties/Advanced and change the Load Screen to something other than random 
 * Change music for atmosphere. 
 
 ### Invisible Items 

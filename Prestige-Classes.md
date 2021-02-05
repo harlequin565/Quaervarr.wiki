@@ -13,4 +13,4 @@ Each player character can only pick one PrC. Once you "buy" your first PrC Enhan
 
 As of writing (Feb 21) there are no pre-requisites for each PrC. Feats contained within the PrC may have pre-reqs, but the classes themselves don't.
 
-If you want to know which feats are available to each PrC, the E6 Enhancement Sheet has all the details.
+If you want to know which feats are available to each PrC, the [E6 Details page](https://github.com/harlequin565/Quaervarr/wiki/E6-Details) has all the details.

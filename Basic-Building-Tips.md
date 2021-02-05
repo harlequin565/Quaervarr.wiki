@@ -11,7 +11,7 @@ The following prefixes are taken...
 * HCR "Borrowed" Scripts: hc_
 * DMFI Stuff dm_
 * E6 System: e6_
-* Jon K (ranger camp builder): jk_
+* Jon K: jk_
 * ATynam: ty_
 
 

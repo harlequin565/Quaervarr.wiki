@@ -16,7 +16,7 @@ Occasionally two or more players want to fight. This is OK, but because of the h
 * - All parties ensure you have a screen dump of the conversation accepting the PvP. Life is so much easier if there is a complaint.
 * - If at all possible, get a DM to witness the event.
 * - Remember not all fights have to be to the death. Perhaps "first blood" or some other form of combat can be used to resolve the situation? It could even be resolved using the dice bag - though this requires patience for both parties!
-* - Mindless killing will not be tolerated. Players will be banned by ip and cd key. No excuses.
+* - Mindless killing will not be tolerated. Players will be banned by cd key. No excuses.
 
 ## DM Veto
 When a DM makes a decision - live with it. You always have the right to play somewhere else.

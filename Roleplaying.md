@@ -7,7 +7,7 @@ The "shout" channel is reserved for DM use only. Please don't abuse this.
 Note also, that the 'party chat' channel can be seen by DMs as well, so please do not hold lengthy conversations in the party chat as this 'might' be very disturbing to the DMs work or embarrasing to you ;)  
 
 ## Moving Around
-When moving around, most people generally walk. There are occasions when they run. Few people however spend their entire lives running everywhere. We understand that sometimes you have to get to a safe place to log, but people constantly running around spoil the ambiance for others. THat said, if you are alone on the server no one is going to tell you to walk :)
+When moving around, most people generally walk. There are occasions when they run. Few people however spend their entire lives running everywhere. We understand that sometimes you have to get to a safe place to log, but people constantly running around spoil the ambiance for others. That said, if you are alone on the server no one is going to tell you to walk :)
 
 ## Emotes
 Put a * between your words to indicate an action rather than speaking. *scratches chin thoughtfully* conveys a lot of mood even though the character says nothing. It's also useful to show that you are there if others are having a conversation (and ignoring you!) close by. Be warned though, it can get repetetive.

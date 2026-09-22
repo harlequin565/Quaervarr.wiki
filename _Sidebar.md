@@ -14,6 +14,7 @@
 
 # E6 System
 * [Overview](https://github.com/harlequin565/Quaervarr/wiki/E6)
+* [Design Review](https://github.com/harlequin565/Quaervarr/wiki/E6-Design-Review)
 
 # Resources
 * [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities)

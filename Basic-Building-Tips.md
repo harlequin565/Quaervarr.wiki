@@ -1,3 +1,5 @@
+# *UNDER REVISION*
+
 ## Naming Convention 
 Name everything that is unique (areas, npc's, equipment, clothes etc) with a two letter prefix indicating your name and an underscore. Wherever possible, make the tag and the resref the same. 
 

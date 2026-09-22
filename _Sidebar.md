@@ -1,4 +1,4 @@
-# [Discord](https://discord.com/channels/788761630539644998/807643618890088478)
+* [Discord](https://discord.gg/8VmbM4kqzP)
 
 # Getting Started
 * [About The Server](https://github.com/harlequin565/Quaervarr/wiki/About-Quaervarr)

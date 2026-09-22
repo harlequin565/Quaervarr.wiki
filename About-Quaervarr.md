@@ -1,4 +1,4 @@
-Quaervarr is a Neverwinter Nights persistent world (PW). It requires only the latest version of NWN with the expansions, as well as the latest Community Expansion Pack. Both NWN and the CEP can be obtained on Steam. If you have a non-steam version of the game, the CEP can be obtained [here](https://neverwintervault.org/cep).
+Quaervarr is a Neverwinter Nights persistent world (PW). It requires only the latest version of NWN with the expansions, as well as the latest Community Expansion Pack. This server runs NWSync and will automatically download the files for you.
 
 This wiki is a repository of information. If you want to stay up to date with what's happening, we're on Discord [here](https://discord.gg/gwWBwpdhQm).
 

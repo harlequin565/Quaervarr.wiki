@@ -25,8 +25,12 @@ We're looking for feedback on character progression, enhancement prerequisites a
 
 In particular, we're interested in builds that become impossible because of conflicting prerequisites, combinations that produce unintended results and classes that have too few worthwhile advancement options.
 
-The [Enhancement Catalogue](Enhancement-Catalogue) contains the current proposed abilities and prerequisites.
+## Enhancement Catalogue
 
-Design discussions take place on the Quaervarr Discord server. The wiki records the current design, while Discord provides somewhere to discuss proposed changes.
+The current E6 enhancement catalogue is available for review:
 
-Features marked as proposed or under testing should not be assumed to be available in the finished game.
+[View the E6 Enhancement Catalogue](https://github.com/harlequin565/Quaervarr/blob/main/E6_Enhancement_Catalogue.csv)
+
+This is a working design document. Not all enhancements have been implemented or tested.
+
+Please use the E6 Design forum on Discord to discuss proposed changes.

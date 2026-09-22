@@ -4,11 +4,10 @@ Characters can rest once every 8 in-game hours. Resting restores a limited numbe
 
 Hit Points Recovered
 
-Resting location	HP recovered
-
-Anywhere	1 HP per character level + Constitution modifier
-
-Comfort zone	2 HP per character level + Constitution modifier
+Resting location    HP recovered
+----------------    -------------------------------
+Anywhere            1 HP per level + CON modifier
+Comfort zone        2 HP per level + CON modifier
 
 Your Constitution modifier is added once, not once per level.
 

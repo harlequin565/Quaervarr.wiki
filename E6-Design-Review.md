@@ -88,19 +88,122 @@ A non-Good stealth/assassination path drawing on Rogue, Assassin, Shadowdancer a
 
 ## 6. Base-class identity
 
-The enhancement system must remain useful to characters who never enter a prestige path. Class-specific options currently under consideration include:
+## Base Class Enhancements
 
-- **Fighter:** weapon specialisation and martial mastery, with some choices deliberately incompatible with the Weapon Master gateway.
-- **Ranger:** further Favoured Enemy development and **Master Hunter**, a specialised bonus against selected favoured enemies (up to three distinct picks), plus proposed additional spell slots.
-- **Paladin:** proposed additional spell slots through Sacred Calling, distinct from Divine Champion progression.
-- **Druid:** Wild Shape progression, improved companions and longer-lasting summons.
-- **Monk:** later monk abilities such as defensive, resistance and ki-themed enhancements, subject to testing at Monk 6.
-- **Rogue:** advanced defensive, skill and sneak-attack options, subject to testing at Rogue 6.
-- **Bard and primary spellcasters:** music, metamagic, spell focus and other specialisation without assuming ordinary post-sixth-level spell progression.
+Prestige classes are not the only route to advancement in Quaervarr. Every base class has access to enhancements that build on its existing abilities, allowing characters to continue developing without entering a prestige path.
 
-This is illustrative, not an exhaustive list of classes or feats. A full catalogue accompanies the technical design work.
+Some enhancements require six levels in a particular class, rewarding characters who choose to specialise rather than multiclass. Others have lower class-level requirements and can complement a wider range of builds.
 
-**Review question:** Can every base class make an interesting long-term character *without* choosing a prestige path?
+The following describes the intended direction for each class. Individual abilities, prerequisites and advancement ranks are detailed in the Enhancement Catalogue.
+
+### Barbarian
+
+Barbarians develop their physical resilience, ferocity and effectiveness in close combat.
+
+Their enhancement path is intended to build on Rage and the class's existing defensive abilities, allowing experienced barbarians to remain formidable front-line combatants without relying on increasingly powerful equipment.
+
+*The Barbarian enhancement tree is still being finalised.*
+
+### Bard
+
+Bards can develop their musical abilities, magical versatility and supporting role within an adventuring party.
+
+Their enhancements focus on improving existing Bard abilities, including Bard Song and spellcasting specialisation. They may also pursue appropriate metamagic and general enhancements.
+
+Bard progression does not grant unrestricted access to higher-level spells.
+
+### Cleric
+
+Clerics can develop their divine spellcasting, turning abilities and specialisation associated with their chosen deity.
+
+General spellcaster enhancements, metamagic and spell focus provide options for further magical development, while divine enhancements can strengthen abilities already available at sixth level.
+
+Clerics who wish to pursue a more martial religious calling may qualify for Divine Champion, but that prestige path is separate from their base-class progression.
+
+*The precise Cleric-specific enhancement tree remains under development.*
+
+### Druid
+
+Druid enhancements develop three principal aspects of the class: Wild Shape, animal companions and summoning.
+
+Experienced druids may gain additional options for transforming into animals, improve the capabilities of their companions or increase the duration of their summoned creatures.
+
+These enhancements are intended to provide distinct ways of specialising, rather than requiring every druid to follow the same progression.
+
+The implementation of additional forms, companion improvements and extended summons is subject to testing.
+
+### Fighter
+
+Fighters have access to further weapon specialisation and martial enhancements.
+
+A Fighter who remains with their base class can pursue mastery of their chosen weapons and develop combat abilities beyond those available during their first six levels.
+
+Some Fighter enhancements are deliberately incompatible with entry into the Weapon Master prestige path. This creates a distinction between a broadly developed martial specialist and a character pursuing the Weapon Master's particular focus on critical hits and a chosen melee weapon.
+
+Fighters can also draw on the general Martial enhancement pool.
+
+### Monk
+
+Monks can develop abilities normally associated with later stages of their class progression, including improved defences, resistance and ki-related abilities.
+
+The intention is to preserve the Monk's distinctive combination of mobility, unarmed combat and personal discipline.
+
+Some of these abilities depend on actual Monk class levels in the NWN engine. They must therefore be tested at Monk 6 before their availability can be confirmed.
+
+### Paladin
+
+Paladins can develop their divine spellcasting through the proposed **Sacred Calling** enhancement line.
+
+Sacred Calling is intended to provide additional spell slots while preserving the Paladin's existing spell progression. It does not grant unrestricted access to higher-level divine spells.
+
+Paladins also have access to appropriate martial and divine enhancements.
+
+Sacred Calling is separate from the Divine Champion prestige path, which offers a different form of divine and martial specialisation.
+
+The additional spell-slot system requires custom implementation and testing.
+
+### Ranger
+
+Rangers can continue developing their Favoured Enemy abilities and their effectiveness against particular types of creature.
+
+**Master Hunter** provides an additional bonus against a selected Favoured Enemy. It may be purchased for up to three distinct Favoured Enemies, allowing a Ranger to specialise in several types of prey.
+
+Rangers may also gain access to additional spell slots through class-specific enhancements.
+
+These options allow Rangers to develop their existing combination of martial ability, wilderness expertise and limited divine magic without requiring a prestige path.
+
+### Rogue
+
+Rogue enhancements focus on defensive abilities, skill development and sneak attacks.
+
+Experienced Rogues can further specialise in avoiding danger, exploiting an opponent's vulnerabilities or developing the skills that distinguish them from other classes.
+
+The intended enhancement pool includes abilities normally associated with later Rogue progression, although their operation at Rogue 6 must be tested.
+
+Rogues interested in a more specialised assassination or shadow-based character may instead pursue the Nightblade prestige path, subject to its entry requirements.
+
+### Sorcerer
+
+Sorcerers can further specialise in their existing spells through metamagic, spell focus and other spellcaster enhancements.
+
+Their progression is intended to make their limited selection of known spells more versatile and effective, rather than simply reproducing conventional higher-level spellcasting.
+
+Sorcerers who want to pursue a particular school or family of magic may also qualify for the Arcane Scholar prestige path.
+
+*Additional Sorcerer-specific enhancements have not yet been finalised.*
+
+### Wizard
+
+Wizards can develop their mastery of existing spells through metamagic, spell focus and other spellcaster enhancements.
+
+Their progression emphasises magical specialisation and the effective use of the spells available within the sixth-level cap.
+
+Arcane Scholar offers a separate prestige path for characters seeking deeper expertise in a particular school or family of magic, including limited exceptional casting abilities.
+
+Ordinary Wizard enhancement progression does not automatically grant higher-level spells or additional conventional class levels.
+
+*Additional Wizard-specific enhancements have not yet been finalised.*
+
 
 ## 7. Implementation and evidence
 

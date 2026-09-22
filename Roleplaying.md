@@ -1,24 +1,57 @@
-A few "house rules" for roleplaying that you may see others using.
+Quaervarr is a roleplaying server. The following conventions help distinguish in-character (IC) activity from out-of-character (OOC) communication and make it easier for everyone to share the game world.
 
-## Chat Window
-Please use the "Tell" channel for OOC chatter. "Party" communication can be used for important OOC messages (such as afk, phone! and back in a mo), but in general, all communication In Character (IC) should be via normal chat and whisper. 
-"Did you see the game last night" - whilst important, has no In Character meaning, and disrupts the ambiance of the area for others - use "Tell" for this.
-The "shout" channel is reserved for DM use only. Please don't abuse this. 
-Note also, that the 'party chat' channel can be seen by DMs as well, so please do not hold lengthy conversations in the party chat as this 'might' be very disturbing to the DMs work or embarrasing to you ;)  
+## Chat
 
-## Moving Around
-When moving around, most people generally walk. There are occasions when they run. Few people however spend their entire lives running everywhere. We understand that sometimes you have to get to a safe place to log, but people constantly running around spoil the ambiance for others. That said, if you are alone on the server no one is going to tell you to walk :)
+Use normal chat and whispers for in-character conversation. Out-of-character discussions are best kept to private Tells.
 
-## Emotes
-Put a * between your words to indicate an action rather than speaking. *scratches chin thoughtfully* conveys a lot of mood even though the character says nothing. It's also useful to show that you are there if others are having a conversation (and ignoring you!) close by. Be warned though, it can get repetetive.
-Use brackets or double brackets to indicate an Out of character comment. For example ((afk)) indicates you are away from the keyboard. (phone) ((doorbell)) and (oven on fire) are all acceptable alternatives. Try to keep it short and for emergencies only though. 
-Finally, remember that this is only a guideline. If you have your own system, it is fine as long as it is clear what is emoted, what is speech and what is OOC.
+Party chat can be used for brief practical messages such as ((AFK)), ((phone)) or ((back shortly)). Bear in mind that DMs can also see party chat, so please avoid lengthy OOC conversations there.
 
-## Language Barrier
-Square brackets indicate the words being spoken in another language. I may choose to implement the language tokens, but until then, simply type _[elven] look at the size of his beard_ to indicate your chosen dialect. Trust to the good RP of other players not to act on that information! Languages are detailed under Resources.
+The Shout channel is reserved for DM announcements.
 
-## Saying Thanks
-If you had fun - tell someone. Either use this board, or more importantly, send a quick "tell" saying thanks. Other people like to know they're heading in the right direction with RP and no feedback means no idea how you're doing.
+## Walking and Running
 
-## Ask for Help!
-If you're really not sure, ask someone for help. the best way to learn though is to get stuck in. Don't be afraid though to ask.
+Characters generally walk when travelling through towns, buildings and other social areas. Running is entirely appropriate when circumstances call for it.
+
+Walking isn't mandatory, particularly when you're travelling alone or simply trying to reach somewhere before logging off. The aim is to maintain a believable atmosphere when interacting with other characters.
+
+## Emotes and OOC Comments
+
+Emotes describe actions that the game engine cannot otherwise represent. Enclose them in asterisks to distinguish them from speech.
+
+For example:
+
+*scratches his chin thoughtfully*
+
+Use double brackets for out-of-character comments:
+
+((AFK))
+((doorbell))
+((back in five))
+
+Other conventions are fine as long as it's clear which parts of a message are speech, actions or OOC communication.
+
+Emotes can add considerably to a scene, but there's no need to describe every movement or reaction.
+
+## Languages
+
+Until an in-game language system is implemented, use square brackets to identify speech in languages other than Common.
+
+For example:
+
+[Elven] Look at the size of his beard!
+
+Players whose characters don't understand the language should treat the words as unintelligible, even though they can read them in the chat window.
+
+See the [Languages](https://github.com/harlequin565/Quaervarr/wiki/Roleplaying/Languages) page for information about languages used in the setting.
+
+## Feedback
+
+If you've enjoyed a roleplaying encounter, let the other players know. A quick Tell after a scene is often appreciated, particularly when someone has put time into creating an interesting character or situation.
+
+Constructive feedback is equally welcome.
+
+## Getting Involved
+
+You don't need extensive roleplaying experience to play on Quaervarr. If you're unsure about a convention, ask another player or a DM.
+
+The easiest way to learn is to get involved. You don't need an elaborate character history, a distinctive accent or pages of prepared dialogue to participate.

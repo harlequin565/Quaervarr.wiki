@@ -1,7 +1,11 @@
-Resting can only be achieved once every 8 hours. 
-Players will heal a limited number of hit points per rest cycle depending on their constitution and where they rest.
-* A character resting in _any_ location will regain **1** hit point per level modified by their Constitution stat bonus with no maximum and a maximum penalty of -1.
-* A character resting in a designated _"comfort zone"_ will regain **2** hit points per level modified by their Constitution stat bonus with a maximum penalty of -1.
+<html>
+<body>
+<!--StartFragment--><h1><span>Resting and Healing</span></h1><p class="isSelectedEnd"><span>Characters can rest once every </span><strong><span>8 in-game hours</span></strong><span>. Resting restores a limited number of hit points based on character level, Constitution modifier and location.</span></p><h2><span>Hit Points Recovered</span></h2>
+Resting location | HP recovered
+-- | --
+Anywhere | 1 HP per character level + Constitution modifier
+Comfort zone | 2 HP per character level + Constitution modifier
 
-_For example. A third level wizard that has died a few times and has a modified CON of 6 (-2 CON penalty), rests in the inn. She will regain (3x2)-1 or 5 HP for the rest. The same wizard resting in a non safe location will regain only (3x1)-1 or 2 HP._
-_A first level Barbarian with 18 CON resting outside would regain (1x1)+4 or 5 HP. Resting at the Oak House would regain him (1x2)+4 or 6 HP. Clear as mud no doubt._
+<p class="isSelectedEnd"><span>Your Constitution modifier is added </span><strong><span>once</span></strong><span>, not once per level.</span></p><p class="isSelectedEnd"><span>A positive Constitution modifier provides its full bonus. A negative modifier reduces the amount healed by a maximum of 1 HP, regardless of how low your Constitution is.</span></p><p class="isSelectedEnd"><span>Designated comfort zones, such as inns, provide better recovery than resting in the wilderness.</span></p><h2><span>Examples</span></h2><p class="isSelectedEnd"><span>A level 3 wizard with a Constitution modifier of -2 recovers:</span></p><ul data-spread="false"><li><strong><span>Resting outside:</span></strong><span> 3 × 1 − 1 = </span><strong><span>2 HP</span></strong></li><li><strong><span>Resting at an inn:</span></strong><span> 3 × 2 − 1 = </span><strong><span>5 HP</span></strong></li></ul><p class="isSelectedEnd"><span>A level 1 barbarian with a Constitution modifier of +4 recovers:</span></p><ul data-spread="false"><li><strong><span>Resting outside:</span></strong><span> 1 × 1 + 4 = </span><strong><span>5 HP</span></strong></li><li><strong><span>Resting at the Oak House:</span></strong><span> 1 × 2 + 4 = </span><strong><span>6 HP</span></strong></li></ul><p><span>Resting in a comfort zone doubles the healing provided by your character level. It does not double your Constitution bonus.</span></p><!--EndFragment-->
+</body>
+</html>

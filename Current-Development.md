@@ -31,6 +31,6 @@ The current E6 enhancement catalogue is available for review:
 
 [View the E6 Enhancement Catalogue](https://github.com/harlequin565/Quaervarr/blob/main/Quaevarr_Enhancements_2026_09_22.csv)
 
-This is a working design document. Not all enhancements have been implemented or tested.
+This is a working design document. Not all enhancements have been implemented or tested. Due to the width of some of the columns you may wish to download it (it's a csv file)
 
 Please use the E6 Design forum on Discord to discuss proposed changes.

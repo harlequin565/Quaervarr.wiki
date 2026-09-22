@@ -1,30 +1,41 @@
-# Lycanthropy - Dealing With The Beast
+# Lycanthropy — Dealing with the Beast
 
-This post serves as a guideline to those who want more information on Lycanthropy, but specifically, how to deal with it In Character.
+Lycanthropy exists in Quaervarr, particularly among the People of the Black Blood in the surrounding Moonwood. However, the condition is not automatically acquired through encounters with lycanthropes.
 
-I am not at all (and never have been) happy at the monster manual descriptions of Lycanthropes, so while the background material makes interesting reading, it can be considered "legendary" information and not an absolutism. i.e. Whatever the book says - take it with a pinch of salt!
+The descriptions in the D&D Monster Manual provide useful background, but they are not definitive accounts of how lycanthropy works in Quaervarr. Much of what is commonly believed about lycanthropes may be folklore, misinformation or incomplete knowledge.
 
-Add to this the fact that most of the protagonists on this server are Lycanthropes and it wouldn't be long before Quaervarr really does become overrun with the hairy-on-the-inside beasites.
+## Infection
 
-So we have to suspend disbelief a little. Here are some guidelines.
+Being bitten by a lycanthrope does not automatically mean your character has contracted lycanthropy.
 
-Unless it has been previously discussed with the DM team you will not be allowed to contract Lycanthropy as it is understood in the game world. Specifically, this means the appropriation of the lycanthropy tool.
+There are several possible explanations for surviving an encounter without becoming infected:
 
-So when you have been attacked by a lycanthrope, you have a few options.
-1. Assume you made the DC save.
-2. Not every lycanthrope is capable of inflicting the disease with a bite. Perhaps it's not in their genes, perhaps they are not of pure blood, or perhaps they simply chose not to infect you. Either way, you got lucky this time.
-3. You have someone with Belladonna nearby to heal you. Belladonna is available in two separate locations in the wood.
-4. Rhaya - in Quaervarr will gladly heal those who are potentially afflicted for no charge. 
-5. You get sick... real sick... and manage to heal in some mysterious way.
+Your character successfully resisted the infection.
+The lycanthrope was unable to transmit the condition.
+Your character received treatment with belladonna, which can be found in the Moonwood.
+Rhaya, in Quaervarr, treated the suspected infection.
+Your character became seriously ill but eventually recovered.
 
-If you are still determined to contract Lycanthropy, then you need to contact the DM team and ask. We will review the application and probably have a chat with you to make sure you're not going to break anything. We will be looking for two capabilities.
+Players are welcome to incorporate these possibilities into their roleplaying.
 
-1. Can you RP a lycanthrope?
-The tool itself, obviously makes the Lycanthrope/PC a lot tougher than normal, and there is a sore temptation to go slaughtering anything in sight with the new found phenomenal cosmic power. We don't want you to do that.
+## Playing a Lycanthrope
 
-2. "With Great Power".
-The tool will make that character a lot less afraid to venture into areas they ordinarily would avoid. This means they will be able to access areas not available to others, and will generally give that player a lot more information about the surrounding areas. If not responsibly played, this can cause resentment in the playerbase that don't have such a tool, and a feeling of "unfairness". We as a DM team need to decide with the player, whether they can deal with this in a responsible way. If you (as another player) see someone change into a lycanthrope, then you can be sure that the DM team have thought long and hard about issuing it. There is also the possibility that the DM widget has been used and the player has no token!
+Lycanthropy is available only by prior agreement with the DM team. Players interested in developing a lycanthropic character should discuss the concept with a DM.
 
-In all likelihood, Lycanthropy will be in the first instance played out with DM control. If the character can manage life as a lycan, then the tool will be given.
+The discussion will cover the character's background, how the condition will affect their roleplaying and how their abilities will fit into the wider game world.
 
-As with all the tokens and widgets for players, if a DM feels it is being abused, it will be removed (no explanation required) and if it begins to cause antagonism between players, it will simply be removed from the module.
+Lycanthropy can provide substantial mechanical advantages, potentially allowing a character to survive encounters or explore areas that would otherwise be extremely dangerous. These abilities come with corresponding roleplaying responsibilities and should not be treated simply as additional combat powers.
+
+## Transformation and Progression
+
+Lycanthropy will generally begin as a DM-managed storyline. The character's condition, transformations and developing abilities can be explored through roleplaying before access to the lycanthropy tool is granted.
+
+The DM team may also use temporary transformations during events without granting a character permanent access to the ability.
+
+## Use of Lycanthropic Abilities
+
+Characters with access to lycanthropic abilities remain subject to the server's normal rules on roleplaying, PvP and exploiting game mechanics.
+
+The DM team may restrict or withdraw access to these abilities if their use becomes incompatible with the character's agreed storyline or the wider game world.
+
+*Under Revision: The availability and implementation of the lycanthropy tool are being reviewed for the revived server.*

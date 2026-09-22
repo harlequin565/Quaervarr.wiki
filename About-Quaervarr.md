@@ -11,3 +11,5 @@ This is not a sprawling module with many towns and cities to explore. The main e
 The main protagonists are the people of the Black Blood. A lycanthrope clan living close to the village. Wild animals populate the woods, and in some deeper parts of the forest, other things dwell.
 
 This server was built by ex-Vast players in 2004. It ran through to 2006 and has remained on a hard-drive until the author discovered NWN was available on Steam! He duested off an old copy of the module and got to work updating it for a new audience.
+
+*September 2026* The server is in pre-alpha state. We have proved that E6 can work. The server was fully functional as a "normal" PW so it is 'simply' a case of updating it for E6. This may take a while though.

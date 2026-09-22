@@ -36,7 +36,7 @@ All alignments are available, provided they are portrayed consistently with the 
 
 Quaervarr itself is predominantly good-aligned. Characters whose actions or affiliations bring them into conflict with the town may face in-game consequences, including exclusion from the settlement.
 
-Evil characters are welcome, but their presence does not override the server's rules on player conduct, theft or consensual PvP.
+Evil characters are welcome, but their presence does not override the server's rules on player conduct, theft or consensual PvP. Rolock wrote a very interesting piece on "[Playing Evil] (https://github.com/harlequin565/Quaervarr/wiki/Playing-Evil)" if you wish to read it.
 
 ## Attributes
 

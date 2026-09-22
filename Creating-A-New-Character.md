@@ -58,7 +58,7 @@ Review the enhancement catalogue if you have a particular character build in min
 
 The server also uses a dice-bag system for situations resolved through roleplaying and DM adjudication. Skills that see relatively little use in ordinary NWN combat may therefore still be useful.
 
-Under review: The previous version of Quaervarr did not support Scribe Scroll, Brew Potion, Craft Armour, Craft Trap, Craft Weapon or Ride. Their status in the revived server has not yet been confirmed.
+*Under review: The previous version of Quaervarr did not support Scribe Scroll, Brew Potion, Craft Armour, Craft Trap, Craft Weapon or Ride. Their status in the revived server has not yet been confirmed.*
 
 ## Religion and Deity
 
@@ -68,7 +68,7 @@ Players should use the spelling provided on the [Deities](https://github.com/har
 
 Clerics must choose two domains permitted by their deity.
 
-Under review: The original server required clerics, druids and paladins to possess a holy symbol to cast spells. The requirements and distribution system for the revived server need to be confirmed.
+*Under review: The original server required clerics, druids and paladins to possess a holy symbol to cast spells. The requirements and distribution system for the revived server need to be confirmed but this is likely to continue.*
 
 ## Familiars and Animal Companions
 
@@ -76,7 +76,7 @@ Familiars and animal companions are subject to setting-specific restrictions.
 
 Consult the [Familiars and Companions](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/Familiars-&-Companions) page before choosing a companion.
 
-Under review: The existing companion restrictions need to be checked against the revived server.
+*Under review: The existing companion restrictions need to be checked against the revived server.*
 
 ## Character Names
 

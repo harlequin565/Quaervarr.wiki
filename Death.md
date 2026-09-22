@@ -38,18 +38,31 @@ Gold loss applies only when returning through the Baatezu. All other penalties a
 
 Death	Gold lost Permanent penalties
 1	None	None
+
 2	50%	None
+
 3	100%	None
+
 4	100%	Fortitude save -1
+
 5	100%	Fortitude save -1, CON -1
+
 6	100%	Fortitude save -1, CON -1, STR -1, 5% ASF
+
 7	100%	Fortitude save -2, CON -1, STR -1, 5% ASF
+
 8	100%	Fortitude save -2, CON -2, STR -1, 5% ASF
+
 9	100%	Fortitude save -2, CON -2, STR -2, 5% ASF
+
 10	100%	Fortitude save -3, CON -2, STR -2, 10% ASF
+
 11	100%	Fortitude save -3, CON -3, STR -2, 10% ASF
+
 12	100%	Fortitude save -3, CON -3, STR -3, 10% ASF
+
 13	100%	Fortitude save -4, CON -3, STR -3, 10% ASF
+
 14	—	Permanent death
 
 ASF = Arcane Spell Failure.

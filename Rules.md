@@ -1,25 +1,55 @@
-# Rules
+# Quaervarr — Server Rules
 
-## General Behaviour
-Players are expected to behave as responsible adults whilst on this server. Verbal abuse of any sort will not be tolerated. Treat others how you would expect them to treat you, so no name-calling, no stalking or harassment of other players. Other offensive behavior at a personal level will not be tolerated. Everyone is here for fun. Players flaunting this rule will be banned.
+Quaervarr is a roleplaying server. These rules are intended to maintain a fair and enjoyable environment for everyone.
 
-## Cheating
-Logging on to drop items, then logging on with another character to collect them is simply cheating. First offense will result in a stern chat with a DM. Second time and the player will be asked to leave.
-Exploiting loopholes in the game system and bugs in the module is also cheating. Each case of this will be dealt with on a per case basis (with the exception of twinking - above)
+## General Conduct
+
+Treat other players and DMs with respect. Personal abuse, harassment, stalking and discriminatory behaviour are not permitted.
+
+Disagreements are inevitable, particularly in a roleplaying environment. Keep disputes between characters separate from disputes between players.
+
+Serious or repeated breaches of these rules may result in removal from the server.
+
+## Cheating and Exploits
+
+Transferring items or gold between your own characters by dropping them and collecting them with another character (twinking) is not permitted.
+
+Knowingly exploiting bugs, loopholes or unintended game mechanics is also prohibited. Please report any exploits you discover to a DM.
+
+Violations will be assessed individually. Repeated or deliberate cheating may result in a ban.
 
 ## Stealing
-Please use a little common sense. A few gold here and a few gold there is one thing. Swords, armour and important items (rings, necklaces etc) would be un-stealable. Players who violate this rule will have a chat for the first offense and be banned second time round. Be warned that stealing from NPC's has dangerous consequences
 
-## Plaver vs Player
-Occasionally two or more players want to fight. This is OK, but because of the harsh death penalty, and the fact that E6 is NOT balanced for PvP, guidelines need to be adhered to.
-* - Do not attack anyone who has not given you permission to do so. This applies to the friends of those involved in PvP as much as anyone. **Unless all parties are in agreement, the event does not take place. **
-* - All parties ensure you have a screen dump of the conversation accepting the PvP. Life is so much easier if there is a complaint.
-* - If at all possible, get a DM to witness the event.
-* - Remember not all fights have to be to the death. Perhaps "first blood" or some other form of combat can be used to resolve the situation? It could even be resolved using the dice bag - though this requires patience for both parties!
-* - Mindless killing will not be tolerated. Players will be banned by cd key. No excuses.
+Character theft is permitted within reasonable limits. Small amounts of gold and minor items may be stolen, but weapons, armour, jewellery and other significant possessions are excluded.
 
-## DM Veto
-When a DM makes a decision - live with it. You always have the right to play somewhere else.
+Theft from NPCs is possible but may carry substantial in-game consequences.
+
+Players who repeatedly disregard these restrictions may be removed from the server.
+
+## Player vs Player (PvP)
+
+PvP is permitted by mutual agreement. Quaervarr's death penalties are significant, and E6 is not designed around balanced PvP encounters.
+
+The following conditions apply:
+
+All participants must explicitly agree to PvP before combat begins. This includes anyone intending to join an ongoing fight.
+
+Keep a screenshot of the agreement in case a dispute arises.
+
+Where possible, arrange for a DM to observe the encounter.
+
+Participants may agree to alternative outcomes, such as first blood, surrender or a dice-based resolution, rather than fighting to the death.
+
+Attacking another player without their consent is prohibited. Deliberate or repeated violations may result in a permanent ban.
+
+## DM Decisions
+
+DMs have final authority over events and rulings during play.
+
+If you disagree with a decision, you are welcome to discuss it with the DM privately after the event. Please avoid interrupting ongoing play to debate rulings.
 
 ## Roleplaying
-This is a roleplaying server. Please encourage your fellow players to roleplay rather than hack 'n' slash. The death rules make this server unnattractive to most people like that, but nonetheless every hacker is a potential roleplayer. Roleplaying will be rewarded with XP. Hacking won't.
+
+Quaervarr is designed around character development, storytelling and interaction with other players.
+
+Roleplaying is encouraged and may be rewarded with XP. Combat is part of the game, but repetitive combat solely to accumulate XP is not the intended focus of the server.

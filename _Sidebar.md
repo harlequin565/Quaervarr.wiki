@@ -1,3 +1,4 @@
+# Community
 * [Discord](https://discord.gg/8VmbM4kqzP)
 
 # Getting Started

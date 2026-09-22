@@ -13,7 +13,7 @@
 * [Prestige Classes](https://github.com/harlequin565/Quaervarr/wiki/Prestige-Classes)
 
 # E6 System
-* [Why E6?](https://github.com/harlequin565/Quaervarr/wiki/E6)
+* [Overview](https://github.com/harlequin565/Quaervarr/wiki/E6)
 
 # Resources
 * [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities)

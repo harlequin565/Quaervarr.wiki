@@ -36,7 +36,8 @@ Death penalties are permanent but not cumulative. The table shows the total pena
 
 Gold loss applies only when returning through the Baatezu. All other penalties apply regardless of the method of resurrection.
 
-Death	Gold lost Permanent penalties
+Death, Gold lost, Permanent penalties
+
 1	None	None
 
 2	50%	None

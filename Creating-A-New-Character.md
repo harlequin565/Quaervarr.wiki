@@ -2,7 +2,7 @@
 
 Quaervarr is a low-magic, roleplaying-focused persistent world using a modified E6 ruleset. Characters can gain a maximum of six conventional levels, after which they continue developing through enhancements.
 
-This page covers the main considerations when creating a character. For information on progression beyond level six, see the [E6 rules](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/E6-Details).
+This page covers the main considerations when creating a character. For information on progression beyond level six, see the [E6 rules](https://github.com/harlequin565/Quaervarr/wiki/E6-Details).
 
 ## Race
 

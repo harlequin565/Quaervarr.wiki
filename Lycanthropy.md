@@ -10,11 +10,11 @@ Being bitten by a lycanthrope does not automatically mean your character has con
 
 There are several possible explanations for surviving an encounter without becoming infected:
 
-Your character successfully resisted the infection.
-The lycanthrope was unable to transmit the condition.
-Your character received treatment with belladonna, which can be found in the Moonwood.
-Rhaya, in Quaervarr, treated the suspected infection.
-Your character became seriously ill but eventually recovered.
+* Your character successfully resisted the infection.
+* The lycanthrope was unable to transmit the condition.
+* Your character received treatment with belladonna, which can be found in the Moonwood.
+* Rhaya, in Quaervarr, treated the suspected infection.
+* Your character became seriously ill but eventually recovered.
 
 Players are welcome to incorporate these possibilities into their roleplaying.
 

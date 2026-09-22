@@ -29,7 +29,7 @@ In particular, we're interested in builds that become impossible because of conf
 
 The current E6 enhancement catalogue is available for review:
 
-[View the E6 Enhancement Catalogue](https://github.com/harlequin565/Quaervarr/blob/main/E6_Enhancement_Catalogue.csv)
+[View the E6 Enhancement Catalogue](https://github.com/harlequin565/Quaervarr/blob/main/Quaevarr_Enhancements_2026_09_22.csv)
 
 This is a working design document. Not all enhancements have been implemented or tested.
 

@@ -1,39 +1,61 @@
-## Summon Spells
-Bioware summon spells have had their duration reduced to that of the PHB. In addition, other summoning "type" spells have had their durations shortened in line with the "army-of-one" prevention scheme. 
+# Additional Game Mechanics
+
+**Under Revision:** The systems described below were part of the original Quaervarr. Their implementation and availability in the revived server are being reviewed.
+
+## Summoning Spells
+
+Summoning spells use the shorter durations described in the D&D Player's Handbook rather than BioWare's default durations.
+
+Other spells that summon creatures or create additional combatants may also have reduced durations. This is intended to prevent individual characters from maintaining large groups of summoned allies.
 
 ## Torches
-Torches have a burn time of 12 hours (twenty five minutes RL). For the last thirty minutes (60 seconds RL) the illumination of the torch will dull somewhat until it goes out completely (and is destroyed)
+
+Torches burn for 12 in-game hours, approximately 25 minutes of real time.
+
+During their final 30 in-game minutes (approximately one minute of real time), their light gradually fades. Once a torch burns out, it is destroyed.
 
 ## Stone of Recall
-This stone is used as a time saving tool, to allow players to return to Quaervarr from most external locations in the world (it does not work from everywhere!). It was created to allow a player to explore further and know that they don't have to go through the drudgery of walking back. If a DM ever has to go afk, it also allows the safe return of players (as well as players going afk, or having to log during an event)
-It is also useful to get back to town should more players log on, and you have a desire to roleplay with them.
-It is NOT a fast teleport system to travel around the world, or a combat saving technique. Nor is it a toy.
-When the stone is used, it will knock the player down for some time. This is to prevent the player using it in combat, and also to ensure the player is somewhere safe before they use it. Roleplay the use of the stone as if you had just walked the distance.
-If this is abused, it will be permanently removed from the player.
-Finally, after using the stone, there is a slight delay where you will stand up. If you move during this time, the returning process will be cancelled. Don't touch the keyboard once you have activated the stone.
+
+The Stone of Recall allows characters to return to Quaervarr from most locations in the world. Some areas restrict its use.
+
+Its purpose is to reduce unnecessary return journeys, particularly after extended exploration or when a player needs to leave the game. It also allows players to return to town to join others for roleplaying.
+
+The stone is not intended for rapid travel between locations or as a means of escaping combat.
+
+Activating it knocks the character down temporarily. Choose a safe location before using it.
+
+After activation, there is a short delay before the return is completed. Moving during this period cancels the process.
+
+For roleplaying purposes, treat the journey as though your character had travelled back to Quaervarr normally.
 
 ## Lycanthropy
-With the proximity of the People of the Black Blood to Quaervarr, it is possible that certain PC's may be infected by Lycanthropy. This confers certain benefits as well as disadvantages to the player. If you are infected and abuse the powers given to you in a non-rp way, then you will have those powers removed.
+
+The presence of the People of the Black Blood near Quaervarr means that characters may encounter lycanthropy.
+
+Infected characters may acquire both benefits and disadvantages associated with their condition.
+
+Lycanthropy is intended to be part of a character's roleplaying and development, rather than simply a source of additional combat abilities.
 
 ## Creature Intelligence
-Using Jasperre's AI system a myriad of possibilities open up with regard to creature AI. Because of this, you may find a creature reacting differently each time you encounter it. This will depend on buffs, party strength and other factors. Mainly though it depends on the intelligence of the creature.
 
-Be warned, that the creature's name "Hobgoblin" does not mean that all creatures with that name are identical. Neither does it mean they will all employ the same tactics.
+Quaervarr uses an enhanced creature AI system. Intelligent enemies may respond to a character's abilities, active spells, party composition and other circumstances.
 
-Treating the "four hobgoblins guarding the cave" in the same manner each time you encounter them, could result in a visit to the fugue, so be warned. Nothing is as it seems.
+Creatures of the same type are not necessarily identical. Two hobgoblins may have different abilities or employ different tactics, even if they share the same name.
 
-This applies to all creatures of intelligence.
+Previous encounters should not be taken as a guarantee of how an enemy will behave the next time it is encountered.
 
 ## Animal Empathy
-The Moonwood is prevalent in animal life, and so too are Rangers and Druid folk. One additional benefit to these characters is that animals will react to them depending on their Animal Empathy skill.
 
-When a PC with ranks in the Animal Empathy skill comes within the perception range of an animal, a d20+Animal Empathy skill roll is made. If this beats the DC of the creature, then the creature will pause for a while before attacking. This should allow the woodsman to move past the animal without having to kill it. 
+Rangers, druids and other characters with ranks in Animal Empathy may be able to pass certain animals without provoking an attack.
 
-The DC of all the animal species varies. No two animals are alike
+When a character with Animal Empathy enters an animal's perception range, the server makes a skill check:
 
-There are some "rabid" animals that are unnafected by the woodsman's skills. These animals may have a different description (right click + examine) but their "names" will still be the same.
+`d20 + Animal Empathy skill modifier`
 
-This "ignorance" does not carry over to party members. Non AE equipped characters will be attacked as normal.
+If the result exceeds the animal's difficulty class (DC), the animal temporarily refrains from attacking. This may give the character enough time to move past without fighting.
 
-Abuse of this system, will in the first instance result in an alignment shift to Evil, and with repeated offence, the system will be removed.
+Different animals have different DCs, including individuals of the same species.
 
+Some animals, including rabid creatures, are unaffected by Animal Empathy. Their descriptions may provide clues to their condition, even when their displayed names are identical to those of ordinary animals.
+
+**Animal Empathy affects only the character making the check.** Other party members may still be attacked normally.

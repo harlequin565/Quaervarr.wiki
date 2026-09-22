@@ -1,23 +1,73 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Death and Resurrection</span></h1><p class="isSelectedEnd"><strong><span>Under Revision:</span></strong><span> The death and resurrection system is being reviewed for the revived Quaervarr server. The rules below describe the intended system, but some implementation details still require testing.</span></p><h2><span>Dying</span></h2><p class="isSelectedEnd"><span>When a character reaches 0 HP, they fall unconscious and begin bleeding. At -10 HP, they die.</span></p><p class="isSelectedEnd"><span>A corpse is created at the character's location, and the player is transported to the Fugue. From there, they have two options: return through the Baatezu or wait for another character to recover their corpse and arrange a resurrection.</span></p><h2><span>Returning Through the Baatezu</span></h2><p class="isSelectedEnd"><span>The Baatezu in the Fugue can return your character to life immediately.</span></p><p class="isSelectedEnd"><span>Choosing this option destroys your corpse in the game world and returns you to the Quaervarr Crypt. Depending on your character's death count, you may also lose some or all of the gold you are carrying.</span></p><p class="isSelectedEnd"><span>The gold loss is shown in the death penalty table below.</span></p><h2><span>Resurrection by Another Player</span></h2><p class="isSelectedEnd"><span>Alternatively, you can remain in the Fugue while another character retrieves your corpse and takes it to a suitable healer.</span></p><p class="isSelectedEnd"><span>Under the original system, Rhaya in Quaervarr was the only NPC cleric capable of raising player characters. The person arranging the resurrection needed to carry the corpse in their inventory and pay 200 GP for the material components.</span></p><p class="isSelectedEnd"><span>Being raised this way avoids the gold loss associated with the Baatezu, but </span><strong><span>does not prevent the normal death penalties</span></strong><span>.</span></p><h3><span>Corpse Persistence</span></h3><p class="isSelectedEnd"><span>The original server used a persistent corpse system. If the server reset while you were waiting in the Fugue, a replacement corpse would appear in the Quaervarr cemetery.</span></p><p class="isSelectedEnd"><span>If your corpse failed to appear, you could contact a DM for assistance.</span></p><p class="isSelectedEnd"><em><span>The NPC resurrection arrangements and corpse persistence system still require testing.</span></em></p><h2><span>Death Penalties</span></h2><p class="isSelectedEnd"><span>Every death counts, regardless of whether your character returns through the Baatezu or is raised by another player.</span></p><p class="isSelectedEnd"><span>Death penalties are </span><strong><span>permanent but not cumulative</span></strong><span>. The table shows the total penalties associated with each death count; penalties from previous deaths are not added again.</span></p><p class="isSelectedEnd"><span>Gold loss applies only when returning through the Baatezu. All other penalties apply regardless of the method of resurrection.</span></p>
-Death | Gold lost through Baatezu | Permanent penalties
--- | -- | --
-1 | None | None
-2 | 50% | None
-3 | 100% | None
-4 | 100% | Fortitude save -1
-5 | 100% | Fortitude save -1, CON -1
-6 | 100% | Fortitude save -1, CON -1, STR -1, 5% ASF
-7 | 100% | Fortitude save -2, CON -1, STR -1, 5% ASF
-8 | 100% | Fortitude save -2, CON -2, STR -1, 5% ASF
-9 | 100% | Fortitude save -2, CON -2, STR -2, 5% ASF
-10 | 100% | Fortitude save -3, CON -2, STR -2, 10% ASF
-11 | 100% | Fortitude save -3, CON -3, STR -2, 10% ASF
-12 | 100% | Fortitude save -3, CON -3, STR -3, 10% ASF
-13 | 100% | Fortitude save -4, CON -3, STR -3, 10% ASF
-14 | — | Permanent death
+*Under Revision: The death and resurrection system is being reviewed for the revived Quaervarr server. The rules below describe the intended system, but some implementation details still require testing.*
 
-<p class="isSelectedEnd"><em><span>ASF = Arcane Spell Failure.</span></em></p><h3><span>Permanent Death</span></h3><p class="isSelectedEnd"><span>A character can be resurrected after their first thirteen deaths, subject to the penalties above.</span></p><p class="isSelectedEnd"><strong><span>The fourteenth death is permanent.</span></strong><span> The character remains in the Fugue and cannot return to the living world.</span></p><h2><span>Banking Your Gold</span></h2><p class="isSelectedEnd"><span>Gold can be deposited with Tolly rather than carried on your character. This provides a way to retain some funds if you choose to return through the Baatezu.</span></p><p class="isSelectedEnd"><em><span>The banking system and its interaction with gold loss still require testing.</span></em></p><h2><span>Massive Damage</span></h2><p class="isSelectedEnd"><span>The original server included protection against some instances of instant death caused by massive damage.</span></p><p class="isSelectedEnd"><span>When triggered, this system reduced a potentially fatal blow to -8 HP, giving the character a chance to survive rather than dying immediately from a particularly unlucky critical hit.</span></p><p class="isSelectedEnd"><span>The protection did not apply in every situation. Some attacks could still kill a character outright.</span></p><p><em><span>The massive-damage protection script requires testing before this behaviour can be confirmed for the revived server.</span></em></p><!--EndFragment-->
-</body>
-</html>
+## Dying
+
+When a character reaches 0 HP, they fall unconscious and begin bleeding. At -10 HP, they die.
+
+A corpse is created at the character's location, and the player is transported to the Fugue. From there, they have two options: return through the Baatezu or wait for another character to recover their corpse and arrange a resurrection.
+
+## Returning Through the Baatezu
+
+The Baatezu in the Fugue can return your character to life immediately.
+
+Choosing this option destroys your corpse in the game world and returns you to the Quaervarr Crypt. Depending on your character's death count, you may also lose some or all of the gold you are carrying.
+
+The gold loss is shown in the death penalty table below.
+
+## Resurrection by Another Player
+
+Alternatively, you can remain in the Fugue while another character retrieves your corpse and takes it to a suitable healer.
+
+Under the original system, Rhaya in Quaervarr was the only NPC cleric capable of raising player characters. The person arranging the resurrection needed to carry the corpse in their inventory and pay 200 GP for the material components.
+
+Being raised this way avoids the gold loss associated with the Baatezu, but does not prevent the normal death penalties.
+
+## Corpse Persistence
+
+The original server used a persistent corpse system. If the server reset while you were waiting in the Fugue, a replacement corpse would appear in the Quaervarr cemetery.
+
+If your corpse failed to appear, you should contact a DM for assistance.
+
+## Death Penalties
+
+Every death counts, regardless of whether your character returns through the Baatezu or is raised by another player.
+
+Death penalties are permanent but not cumulative. The table shows the total penalties associated with each death count; penalties from previous deaths are not added again.
+
+Gold loss applies only when returning through the Baatezu. All other penalties apply regardless of the method of resurrection.
+
+Death	Gold lost Permanent penalties
+1	None	None
+2	50%	None
+3	100%	None
+4	100%	Fortitude save -1
+5	100%	Fortitude save -1, CON -1
+6	100%	Fortitude save -1, CON -1, STR -1, 5% ASF
+7	100%	Fortitude save -2, CON -1, STR -1, 5% ASF
+8	100%	Fortitude save -2, CON -2, STR -1, 5% ASF
+9	100%	Fortitude save -2, CON -2, STR -2, 5% ASF
+10	100%	Fortitude save -3, CON -2, STR -2, 10% ASF
+11	100%	Fortitude save -3, CON -3, STR -2, 10% ASF
+12	100%	Fortitude save -3, CON -3, STR -3, 10% ASF
+13	100%	Fortitude save -4, CON -3, STR -3, 10% ASF
+14	—	Permanent death
+
+ASF = Arcane Spell Failure.
+
+## Permanent Death
+
+A character can be resurrected after their first thirteen deaths, subject to the penalties above.
+
+The fourteenth death is permanent. The character remains in the Fugue and cannot return to the living world.
+
+## Banking Your Gold
+
+Gold can be deposited with Tolly rather than carried on your character. This provides a way to retain some funds if you choose to return through the Baatezu.
+
+## Massive Damage
+
+The original server included protection against some instances of instant death caused by massive damage.
+
+When triggered, this system reduced a potentially fatal blow to -8 HP, giving the character a chance to survive rather than dying immediately from a particularly unlucky critical hit.
+
+The protection did not apply in every situation. Some attacks could still kill a character outright.

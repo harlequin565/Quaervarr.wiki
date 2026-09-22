@@ -1,62 +1,97 @@
-Upon arrival you will be asked to create a new character. Some things to bear in mind...
+## Creating a New Character
+
+Quaervarr is a low-magic, roleplaying-focused persistent world using a modified E6 ruleset. Characters can gain a maximum of six conventional levels, after which they continue developing through enhancements.
+
+This page covers the main considerations when creating a character. For information on progression beyond level six, see the [E6 rules](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/E6-Details).
 
 ## Race
-Drow, Wemics and Brownies are not playable races here. Until I can discover how to prevent them showing at the character creation screen, I can't stop someone creating a character. However the character will not be able to progress past the welcome area. 
 
-Subraces are also not going to be used here and neither will they ever, however feel free to roleplay a subrace if it makes you happy... Please try and keep the skin colourings of your character within the racial tolerances. 
+Drow, wemics and brownies are not available as playable races.
 
-With respect to racial tolerance (or lack of), I am a firm believer in the fact that Player Characters are quite often the exception to the rule. By all means play out your racial hatreds, but you will not be frowned upon for treating everyone equally. Some Gods actually advocate this in their dogma.
+Subraces do not have separate mechanical benefits, although players are welcome to incorporate an appropriate subrace into their character's background and roleplaying.
+
+Characters should have appearances consistent with their chosen race and the setting. Unusual appearances can be discussed with a DM.
+
+Racial attitudes exist within the game world, but player characters are not required to share them. Characters may challenge established prejudices or reflect them as part of their roleplaying.
 
 ## Portraits
-Feel free to use custom portraits. There will be a Discord post where you may post the link. Once we have enough, a portrait pack will be available for download.
+
+Custom portraits are welcome. Players can share their portrait files through Discord so that others can see them in-game.
+
+A community portrait pack may be made available once enough portraits have been collected.
 
 ## Class
-With a level cap of 6 it may be tempting to multiclass to "spread the love". Some Feats will only be available to those people who have taken all 6 levels in one class (Capstone Feats) and some will require a minimum number of levels as a certain class ("Feat needs 4 levels of Rogue" for example). 
 
-The level cap is 6. Building for a prestige class, or specific high level build is not going to work the same on this server. If you like to pre-build your character, I suggest reading through the [detailed E6 rules.](https://github.com/harlequin565/Quaervarr/wiki/E6-Details).
+Quaervarr has a conventional level cap of six. Multiclassing is permitted, but your choice of class levels will affect the enhancements available after reaching the cap.
+
+Some enhancements require six levels in a single class. Others have lower class-level requirements or depend on particular feats and skills.
+
+Prestige classes are handled through the E6 enhancement system rather than by taking conventional prestige-class levels. Characters can pursue one prestige-class path, subject to its prerequisites.
+
+Players who enjoy planning their builds should consult the [E6 rules](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/E6-Details) and enhancement catalogue before choosing their starting class.
 
 ## Alignment
-Any alignment is fine as long as it is well played. Bear in mind that the central hub (Quaervarr) is a good aligned area so be aware that once your Evil character is "outed" they will no longer be allowed in the town limits. En ex Quaervarr player wrote a great treatise on playing evil in the resources section.
+
+All alignments are available, provided they are portrayed consistently with the character and setting.
+
+Quaervarr itself is predominantly good-aligned. Characters whose actions or affiliations bring them into conflict with the town may face in-game consequences, including exclusion from the settlement.
+
+Evil characters are welcome, but their presence does not override the server's rules on player conduct, theft or consensual PvP.
 
 ## Attributes
-_(Or, "choosing 8")_
 
-My main issue with low attributes is seeing a half-orc character with low mental stats and high physical stats that can tank through pretty much everything on the server (and does so). When it then comes time to RP, the player then RP's "themselves", i.e. they are polite, intelligent and personable. 
+Your character's attributes should inform how you portray them.
 
-An 8 applies a negative penalty to any skills attempted with that attribute, so in pure game mechanics the attribute is poor enough to make skills associated with that attibute harder. I'm fully aware of how bad the D&D system is for doing this, but for the sake of argument, that's how it is. 
+A low score represents a limitation, not simply an opportunity to allocate more points elsewhere. Some limitations are already reflected in the game mechanics, while others are more apparent through roleplaying.
 
-If any of your attibutes have a negative modifier (9 or less) then that attribute is deficient in some way. The lower you go, the more deficient it is. Fact. 
+Charisma is a particular example. A character with low Charisma might be abrasive, socially awkward, intimidating without intending to be, unusually withdrawn or simply poor at communicating. They do not necessarily have to be rude or unpleasant.
 
-Now onto the more difficult point of playing that stat. Most attributes don't need to be played low, because that negative penalty affects either combat or skills. At it's most base, Low STR = less chance to hit = poor in HtH combat & less carrying capacity. 
+Similarly, low Intelligence does not require a character to behave foolishly in every situation, and low Wisdom need not mean an inability to make sensible decisions. Attributes describe tendencies and capabilities rather than prescribing a single personality.
 
-A low Charisma is not penalised in game as the other attributes are, which make it an ideal target for reduction when selecting attributes. That is why there is more focus on this attribute, and a need for you as a player to prove to us as DM's that you didn't just choose it to get an extra point in other attributes (often STR). We see 8 charisma a LOT. Most half orcs and dwarves have it, at least half the fighter classes have it. Only occasionally do we see any evidence of the low score in a description, or through roleplay. That is why I'm wittering on about it here. 
+There is no requirement to optimise a character's attributes, but the character you portray should broadly reflect the one you have created.
 
-Having a CHA of 8 should represent the same disadvantage as having a STR of 8. After all, you get the extra points to put where you want. Going back to my Champions days, a disadvantage that doesn't disadvantage you isn't worth any limitation. If you have a Charisma of 8, it must be limiting in some way to your character. Be that through RP or not. That is what I look for when judging whether it is being played well. There is not as much call to ask for RP of (for example) STR 8, as the character is already limited by carrying capacity and combat impairment. Rarely do we see CON, WIS, or DEX of 8, and all my experiences of people with 8 INT indicates it is fairly easy (with the reduction in skill points) to RP. 
+## Feats and Skills
 
-In other words, if you don't think you can show (through RP) that you have a low charisma, then allocate a 10-11 to the attribute. 
+Quaervarr's E6 system places particular importance on feats, skills and class-level prerequisites. Choices made during your first six levels may determine which enhancements become available later.
 
-## Feats & Skills
-The following feats & skills have no in-game use currently.
+Review the enhancement catalogue if you have a particular character build in mind.
 
-Scribe Scroll, Brew Potion, Craft Armour, Craft Trap, Craft Weapon, Ride
+The server also uses a dice-bag system for situations resolved through roleplaying and DM adjudication. Skills that see relatively little use in ordinary NWN combat may therefore still be useful.
 
-I did have a plan to implement a crafting system which I may revisit in future and which may make use of these feats & skills. Until then though, these are wasted Feat choices and skill spends.
+Under review: The previous version of Quaervarr did not support Scribe Scroll, Brew Potion, Craft Armour, Craft Trap, Craft Weapon or Ride. Their status in the revived server has not yet been confirmed.
 
-Please note that Quaervarr employs a dice bag system and DMs love calling for skill rolls, so no skill is a wasted pick.
+## Religion and Deity
 
-## Religion & Deity
-Divine casters (Paladin, Druid or Cleric) will need a Holy Symbol in order to cast spells. There is a dispensor in the welcome area. This dispensor will also set the "Deity" field should you have forgotten/missed that bit out. Should you forget, or take a divine level multiclass after level 1, you will need to contact a DM for a symbol.
+Religion is an important part of the setting. Your character's chosen deity may affect dialogue, factions, quests and interactions with NPCs.
 
-This is an important entry. Please make sure your chosen god is in here, and use the spelling from the post on [Deities](https://github.com/harlequin565/Quaervarr/wiki/Deities). Many conversations, factions, stores and other such things call to look at the Deity entry. If it's empty you will never benefit. Some of the deities have been highlighted as more popular ones in the area. If you are a Cleric, Paladin or Druid, this field **must** be filled out. On the up side, the Holy Symbol that is given in the welcome area atuo-populates this field. **The down side is that Clerics, Paladins and Druids without this field filled out will be unable to cast spells**. Also, bear in mind that we require that Clerics choses their two Domains from the list of domains under their chosen Deity.
+Players should use the spelling provided on the [Deities](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/Deities) page when entering a deity during character creation.
 
-## Familiars & Animal Companions
-Also, we have limits on Familiars and Animal Companions. Please review [this page](https://github.com/harlequin565/Quaervarr/wiki/Familiars-&-Companions) in order to avoid disappointment when your summon fails.
+Clerics must choose two domains permitted by their deity.
 
-## Name
-Please keep your name reasonable and in keeping with a roleplaying setting. No "Sir Tarmac of the Road" please. Also, Please do NOT use speech marks to denote a nickname title as this breaks character storage.
+Under review: The original server required clerics, druids and paladins to possess a holy symbol to cast spells. The requirements and distribution system for the revived server need to be confirmed.
 
-## Background
-A physical description should go in here. Nothing that someone observing the character couldn't see should be present. No one should be able to tell that you are "from a long line of noble gnomes" by right clicking on you. Character backgrounds and histories can go in the appropriate post on the Discord.
+## Familiars and Animal Companions
 
-With respect to character backgrounds - while we realize some players wish to play highly epic characters, possibly with grand histories, please remember that the server is low magic, with a strong bent towards realism. Please try to use your judgement when building a character, and thinking of their history. When in doubt submit your idea to a DM, and they'll be glad to help you. Remember, treat this game like any Pencil and Paper campaign you might play in. Think of a character, work up their history, but remember, the DM's have the final say on what is going to work, and what won't work in the campaign setting.
+Familiars and animal companions are subject to setting-specific restrictions.
 
+Consult the [Familiars and Companions](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/Familiars-&-Companions) page before choosing a companion.
+
+Under review: The existing companion restrictions need to be checked against the revived server.
+
+## Character Names
+
+Choose a name appropriate to the setting and your character's background.
+
+Do not include quotation marks in character names. These have previously caused problems with character storage.
+
+## Description and Background
+
+Your in-game character description should contain information another character could reasonably observe: physical appearance, clothing, distinguishing features, mannerisms and similar details.
+
+Private history, ancestry, motivations and other information that would not be immediately apparent belong in your character's background rather than their visible description.
+
+Character backgrounds can be shared and discussed on Discord.
+
+Quaervarr is a low-magic setting in which characters begin as relatively ordinary adventurers. Elaborate histories are welcome, but a new character should not arrive with achievements, powers or influence that are incompatible with their starting level or the setting.
+
+If your concept involves an unusual background, an established organisation or a significant connection to the game world, discuss it with a DM before playing.

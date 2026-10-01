@@ -11,7 +11,7 @@ The design is sufficiently developed to invite feedback, but not every proposed 
 | System                     | Status                                                                      |
 | -------------------------- | --------------------------------------------------------------------------- |
 | Six-level cap              | Implemented                                                                 |
-| Enhancement framework      | Designed; Purchasing (and refund) implemented                               |
+| Enhancement framework      | Implemented; Purchasing (and refund) implemented                            |
 | Global advancement ranks   | Implemented                                                                 |
 | Prestige-class progression | Designed; individual abilities under test                                   |
 | Weapon Master              | Several abilities tested successfully; others require custom implementation |

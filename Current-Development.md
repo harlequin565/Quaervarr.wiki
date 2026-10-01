@@ -11,13 +11,15 @@ The design is sufficiently developed to invite feedback, but not every proposed 
 | System                     | Status                                                                      |
 | -------------------------- | --------------------------------------------------------------------------- |
 | Six-level cap              | Implemented                                                                 |
-| Enhancement framework      | Designed; purchasing system in development                                  |
-| Global advancement ranks   | Designed                                                                    |
+| Enhancement framework      | Designed; Purchasing (and refund) implemented                               |
+| Global advancement ranks   | Implemented                                                                 |
 | Prestige-class progression | Designed; individual abilities under test                                   |
 | Weapon Master              | Several abilities tested successfully; others require custom implementation |
 | Character Journal          | Planned                                                                     |
 | Enhancement Catalogue      | Draft available for review                                                  |
-| Other class enhancements   | Design and feasibility testing                                              |
+| Other class enhancements   | General Feats implemented, Spellcaster Feats in progress                    |
+
+Overall Progress: E6 Completiion at 46% (1/10/2026)
 
 ## Reviewing the Design
 

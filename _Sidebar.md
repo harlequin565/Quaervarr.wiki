@@ -16,7 +16,7 @@
 
 # E6 System
 * [Overview](https://github.com/harlequin565/Quaervarr/wiki/E6)
-* [Design Review](https://github.com/harlequin565/Quaervarr/wiki/E6-Design-Review)
+* [Design Review](https://github.com/harlequin565/Quaervarr/wiki/Quaervarr-E6-%E2%80%94-System-Overview-&-Community-Design-Review)
 * [Current Development](https://github.com/harlequin565/Quaervarr/wiki/Current-Development)
 
 # Resources

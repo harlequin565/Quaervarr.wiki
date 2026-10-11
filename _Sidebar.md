@@ -13,7 +13,6 @@
 * [Familiars & Companions](https://github.com/harlequin565/Quaervarr/wiki/Familiars-&-Companions)
 * [Additional Game Mechanics](https://github.com/harlequin565/Quaervarr/wiki/Other-Tweaks)
 * [Custom Items](https://github.com/harlequin565/Quaervarr/wiki/Custom-Items-&-Housing)
-* [Prestige Classes](https://github.com/harlequin565/Quaervarr/wiki/Prestige-Classes)
 
 # E6 System
 * [Overview](https://github.com/harlequin565/Quaervarr/wiki/E6)

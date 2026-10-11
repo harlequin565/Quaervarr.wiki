@@ -54,7 +54,7 @@ There is no requirement to optimise a character's attributes, but the character 
 
 Quaervarr's E6 system places particular importance on feats, skills and class-level prerequisites. Choices made during your first six levels may determine which enhancements become available later.
 
-Review the enhancement catalogue if you have a particular character build in mind.
+Review the [Enhancement Database](https://github.com/harlequin565/Quaervarr/blob/main/enhancements.csv) if you have a particular character build in mind.
 
 The server also uses a dice-bag system for situations resolved through roleplaying and DM adjudication. Skills that see relatively little use in ordinary NWN combat may therefore still be useful.
 
@@ -64,11 +64,7 @@ The server also uses a dice-bag system for situations resolved through roleplayi
 
 Religion is an important part of the setting. Your character's chosen deity may affect dialogue, factions, quests and interactions with NPCs.
 
-Players should use the spelling provided on the [Deities](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/Deities) page when entering a deity during character creation.
-
-Clerics must choose two domains permitted by their deity.
-
-*Under review: The original server required clerics, druids and paladins to possess a holy symbol to cast spells. The requirements and distribution system for the revived server need to be confirmed but this is likely to continue.*
+The [Deities](https://github.com/harlequin565/Quaervarr/wiki/Creating-A-New-Character/Deities) page gives a full and final list of deities playable in this module. It also lists the Domain choices available to those deities. Players should choose domains that are relevant to their deity choice. Domains cannot be changed once chosen (I tried, believe me I tried) and the game checks your domain choice vs the Deity. If you have a mismatch, you will need to recreate your character.
 
 ## Familiars and Animal Companions
 

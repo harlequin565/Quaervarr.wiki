@@ -11,7 +11,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Wizards and Mages, spellcasters in general, monks of the Shining Hand.
 * Worshippers - Philosiphers, Sages, Sorcerers and Wizards.
 * Cleric Alignment - Lawful Evil, Lawful Good, Lawful Neutral.
-* __In Game Domains - Knowledge, Magic, Law, Protection.
+* **In Game Domains - Knowledge, Magic, Law, Protection.
 * Favoured Weapon - Quarterstaff
 * Dogma - Reason is the best way to approach magic. Use the art wisely, and always be mindful if when it is best not to use magic. Teach the wielding of magic throughout Faerun so that the responsible use and knowledge of magic may spread. Do not hoard your knowledge and share magic with those who show interest.
 * Other Info - Azuth's clergy are mostly wizards and monks, though multiclassed clerics are not uncommon. Known as the Magistrati, they tend to dress in elaborate impractical clothing with large hats and collars.

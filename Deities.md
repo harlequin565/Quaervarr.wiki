@@ -1,6 +1,6 @@
 # Deities of Faerun
 
-This section is intended as a guide to the deities of Faerun to allow the player to better play a worshipper of that deity. Further reference material can be found in the Forgotten Realms campaign Guide or the Faiths and Pantheons sourcebook. Material here is taken from the Faiths and Pantheons book. Some deities are noted as being prevalent in the Moonwood.
+This section is intended as a guide to the deities of Faerun to allow the player to better play a worshipper of that deity and to see which Domains are granted by each deity. Further reference material can be found in the Forgotten Realms campaign Guide or the Faiths and Pantheons sourcebook. Material here is taken from the Faiths and Pantheons book. Some deities are noted as being prevalent in the Moonwood.
 
 ## Major Deities of Faerun
 
@@ -24,7 +24,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Strife, Hatred, Tyranny, Fear.
 * Worshippers - Conquerors, Evil fighters of any profession, Tyrants &amp; wizards.
 * Cleric Alignment - Lawful Neutral, Lawful Evil, Neutral Evil
-* Domains - Evil, Destruction, Hatred, Law, Tyranny.
+* **In Game Domains - Evil, Destruction, Law, Strength, War**
 * Favoured Weapon - The Morningstar
 * Dogma - Serve no one but Bane. Fear him always and make others fear him even more than you do. Defy Bane and die. 
 * Other Info - Bane\'s tyranny is known throughout the continent, and it his face that is seen as the face of evil.
@@ -37,7 +37,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Agriculture, Plants cultivated by humans, Farmers, Gardners &amp; Summer.
 * Worshippers - Peasants, Indentured servants, Druids, Farmers &amp; Gardeners.
 * Cleric Alignment - Chaotic Good, Lawful Good, Neutral Good, Neutral.
-* Domains - Animal, Earth, Good, Plant, Protection, Renewal.
+* **In Game Domains - Animal, Earth, Good, Plant, Protection, Renewal**
 * Favoured Weapon - Scythe
 * Dogma - Growing and reaping are part of the natural cycle of life. Destruction for no purpose is anathema. Let no day pass in which you have not helped a living thing flourish. Nurture, tend and plant wherever possible.
 * Other Info - Many of her clergy are also farmers and/or gardeners. Clerics sometimes multiclass as rangers or druids. 
@@ -50,7 +50,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Murder, Lies, Intrigue, Deception and Illusion
 * Worshippers - Power hungry humans, former worshippers of Bane, Baal and Mhyrkul
 * Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil
-* Domains - Chaos, Destruction, Evil, Illusion, Trickery.
+* **In Game Domains - Chaos, Destruction, Evil, Trickery**
 * Favoured Weapon - Longsword
 * Dogma - Death to all those who oppose Cyric. Battle against clergy of other faiths for they are false prophets. Break not into open rebellion for the marching armies force the false deities into action.
 * Other Info - Due to the madness of Cyric spreading different teachings, many clergy follow different path, which may sometimes put them at odds with each other. Cyric\'s temples are festering sores of evil varying widely in appearance and reflecting the deities chaotic nature.

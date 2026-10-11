@@ -1,4 +1,4 @@
-*Under Revision: The death and resurrection system is being reviewed for the revived Quaervarr server. The rules below describe the intended system, but some implementation details still require testing.*
+*Under Revision: The death and resurrection system is being reviewed for the revived Quaervarr server. The rules below describe the previous system. I am keeping permadeath and penalties for dying, but still working on details.*
 
 ## Dying
 

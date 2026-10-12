@@ -115,7 +115,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Death, the Dead.
 * Worshippers - The dying, families of the dying, gravediggers, hunters of the undead, morticians, mourners.
 * Cleric Alignment - Any Lawful
-* Domains - Fate, Law, Protection, Travel.
+* **In Game Domains - Death, Law, Protection, Travel**
 * Favoured Weapon - Bastard Sword
 * Dogma - Death is part of life. Not an ending, but a beginning. Help others die at their appointed time with dignity. Speak against those that would artificially prolong their lives. 
 * Other Info - Never control the undead, choosing instead to destroy them. 
@@ -128,7 +128,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Elemental fire, Purification through fire.
 * Worshippers - Druids, Thayans, Elemental Archons.
 * Cleric Alignment - Any apart from Chaotic Evil &amp; Chaotic Good.
-* Domains - Destruction, Fire, Renewal, Suffering.
+* **In Game Domains - Destruction, Fire, Renewal**
 * Favoured Weapon - Spiked Chain
 * Dogma - Those fit to succeed will do so. Fire &amp; purity are the same, smoke is produced by the air in its jealousy. Kossuth sends his pure fire to temper us all and temper our souls so that we may achieve a pure state.
 * Other Info - Interacts little with the other deities of Faerun with the closest ally being Bane...
@@ -141,7 +141,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Athletics, Birth, Creativity, Dawn, Renewal, Self-Perfection, Spring, Vitality, Youth.
 * Worshippers - Aristocrats, Artists, Athletes, Merchants, Monks, The young.
 * Cleric Alignment - Any Good.
-* Domains - Good, Nobility, Protection, Renewal, Strength, Sun.
+* **In Game Domains - Good, Protection, Renewal, Strength, Sun**
 * Favoured Weapon - The Mace.
 * Dogma - Strive always to aid, to foster new hope, new ideas, and new prosperity for all humankind. Wherever you go, plant seeds of hope, new ideas, and plans for a rosy future in the minds of all. Avoid negativity.
 * Other Info - Clerics of Lathander tend to be utopians. 
@@ -154,7 +154,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Assasins, Chaos, Darkness, Drow, Evil, Spiders.
 * Worshippers - Drow and depraved elves.
 * Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil.
-* Domains - Chaos, Drow, Evil, Darkness, Destruction, Spider, Trickery.
+* **In Game Domains - Chaos, Darkness, Destruction, Evil, Trickery**
 * Favoured Weapon - Dagger
 * Dogma - Fear is strong as steel while love and respect are weak and useless. Revere arachnids of all kinds. Those who kill or mistreat a spider must die.
 * Other Info - Worshipped almost exclusively by the drow elves.
@@ -166,7 +166,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Alignment - Chaotic Evil
 * Portfolio - Bloodlust, Evil lycanthropes, Hunters, Marauding Beasts.
 * Worshippers - HUnters, Evil lycanthropes, Rangers, Druids.
-* Cleric Alignment - Chaotic Evil, Chaotic Neutral, Neutral Evil.
+* **In Game Domains - Animal, Chaos, Evil, Strength**
 * Domains - Animal, Chaos, Evil, Moon, Strength.
 * Favoured Weapon - Claw Bracer
 * Dogma - Survival of the fittest. A brutal bloody death has great meaning. Show no fear in the hunt. Slay not the young or the pregnant so that prey will remain plentiful. Taste the blood of those you slay and never kill from a distance.
@@ -180,7 +180,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Shadows, Thievery, Thieves
 * Worshippers - Assasins, Beggars, Criminals, Rogues, Shades, Shadowdancers.
 * Cleric Alignment - Any Evil
-* Domains - Darkness, Evil, Luck, Trickery.
+* **In Game Domains - Darkness, Evil, Luck, Trickery**
 * Favoured Weapon - Longsword.
 * Dogma - Ownership is nine tenths of what is right and is defines as posession. Stealth and warines are virtues, as are lies and glibness, twisting the meaning of words to suit ones own purpose. Manipulation is better than force. Trust in the shadows for the bright way makes you an easy target.
 * Other Info - 
@@ -193,7 +193,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Autumn, Dryads, Forest creatures, forests, rangers.
 * Worshippers - Druids, Fey creatures, Foresters, Rangers.
 * Cleric Alignment - Any Good
-* Domains - Animal, Good, Plant, Travel.
+* **In Game Domains - Animal, Good, Plant, Travel**
 * Favoured Weapon - Scimitar
 * Dogma - Live as one with the woods. Do not allow trees to be needlessly felled, or the forest burned. Protect the forest life. Restore the natural harmony.
 * Other Info - A more relaxed nature deity than (for example) Silvanus, whose clergy often strive to find the harmony between civilisation and nature.
@@ -206,7 +206,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Magic, Spells, The Weave.
 * Worshippers - Elves, Half-Elves, Sorcerers, Wizards.
 * Cleric Alignment - Any lawful, Chaotic Good, Neutral Good.
-* Domains - Good, Illusion, Knowledge, Magic, Rune, Spell.
+* **In Game Domains - Good, Knowledge, Magic, Protection**
 * Favoured Weapon - Shuriken
 * Dogma - Love magic for itself. Do not use it as a weapon to reshape the world at your will. Magic is art, the gift of the lady, and those who wield it are most priveliged. Use the art deftly and efficiently, not carelessly and recklessly.
 * Other Info - 
@@ -219,7 +219,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Bards, Inspiration, Inventors, Knowledge.
 * Worshippers - Artists, Bards, Sages, Scholars, Scribes, Wizards.
 * Cleric Alignment - Any
-* Domains - Charm, Knowledge, Luck, Travel, Trickery.
+* **In Game Domains - Knowledge, Luck, Travel, Trickery**
 * Favoured Weapon - Longsword
 * Dogma - Knowledge is supreme. An idea has no weight and yet can move mountains. Knowledge is power and must be used with great care. Teach and revere reading and writing to all that ask.
 * Other Info - 
@@ -232,7 +232,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Moon, Questors, Stars, Wanderers.
 * Worshippers - Female spellcasters, Navigators, Monks, Sailors.
 * Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-* Domains - Chaos, Good, Protection, Moon, Travel.
+* **In Game Domains - Chaos, Good, Healing, Protection, Travel**
 * Favoured Weapon - Heavy Mace
 * Dogma - As the silver moon waxes and wanes, so does life. Turn to the moon and she will be your true guide. Promote acceptance and tolerance. See all other beings as equals.
 * Other Info - Selune represents the mysterious power of the moon, the celestial force that changes the tides, orders reproductive cycles. Ancient and one of the oldest deities on Faerun, Selune approaches existence with a placid calm.

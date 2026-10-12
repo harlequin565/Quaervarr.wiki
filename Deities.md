@@ -63,7 +63,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Song, Beauty, Dance, Swordwork, Hunting, Moonlight.
 * Worshippers - Good aligned drow, HUnters, Surface-dwelling elves.
 * Cleric Alignment - Chaotic Good, Chaotic Neutral, Neutral Good.
-* Domains - Chaos, Charm, Drow, Elf, Good, Moon, Portal.
+* **In Game Domains - Chaos, Charm, Good, Protection, Travel**
 * Favoured Weapon - Bastard Sword
 * Dogma - Be always kind, except in battle with evil, Encourage happiness everywhere. Promote harmony between races. Befriend strangers, shelter those without homes and feed the hungry.
 * Other Info - Little known and poorly understood church, promoting harmony between races and understanding of those with differences (such as the drow). All worshippers nurture beauty, music, craft and song.
@@ -76,7 +76,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Artifice, Craft, Construction, Smithwork.
 * Worshippers - Blacksmiths, Crafters, Engineers, Gnomes, Inventors, Woodworkers
 * Cleric Alignment - Any
-* Domains - Craft, Earth, Fire, Knowledge, Metal, Planning.
+* **In Game Domains - Earth, Fire, Knowledge, Magic**
 * Favoured Weapon - Warhammer
 * Dogma - Talk is for others, while those that serve Gond - do. Become skilled at making things, and encourage new ways of doing things.
 * Other Info - Most clergy are also master-craftsmen in some regard.
@@ -89,7 +89,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Guardians, Protectors, Protection
 * Worshippers - Explorers, Fighters, Guards, Mercinaries, Paladins
 * Cleric Alignment - Any lawful
-* Domains - Law, Planning, Protection, Strength
+* **In Game Domains - Law, Protection, Strength, War**
 * Favoured Weapon - Bastard Sword
 * Dogma - Be Vigilant. Stand, wait and watch carefully. Protect the weak, poor, injured and young and do not sacrifice them for yourself.
 * Other Info - The ultimate guardian. The church is organised into a military hierarchy. 
@@ -102,7 +102,7 @@ This section is intended as a guide to the deities of Faerun to allow the player
 * Portfolio - Endurance, Suffering, Martyrdom, Perseverance.
 * Worshippers - The lame, the oppressed, the poor, monks, paladins, serfs and slaves.
 * Cleric Alignment - lawful Good, Lawful Neutral, Neutral Good.
-* Domains - Good, Healing, Law, Strength, Suffering.
+* **In Game Domains - Good, Healing, Law, Strength**
 * Favoured Weapon - The open hand (unarmed strike)
 * Dogma - Help all who hurt, no matter who they are. The true holy take on the suffering of others.  If you suffer in his name, Ilmater is there to support you. Emphasize the spiritual nature of life over the existence of the physical body.
 * Other Info - Ilmatari share all they have with those who are less fortunate

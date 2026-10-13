@@ -531,7 +531,7 @@ Not a complete list. For a full and complete reference, the Faiths & Pantheons b
 
 ## Elven Specific Deities
 
-### Corellon Latherian
+### Corellon Larethian
 * The creator of the Elves, The First of the Seldarine, The Coronal of Arvandor.
 * Symbol - Crescent Moon
 * Alignment - Chaotic Good
@@ -581,7 +581,7 @@ Not a complete list. For a full and complete reference, the Faiths & Pantheons b
 * Dogma - The great oak draws all its energy from the living creatures of the world. Live in harmony with the natural world. Defend the great forests from those that would ravage its riches.
 * Other Info - 
 
-### Sheverash
+### Shevarash
 * The Black Archer, The Night Hunter.
 * Symbol - Broken arrow above a teardrop.
 * Alignment - Chaotic Neutral.

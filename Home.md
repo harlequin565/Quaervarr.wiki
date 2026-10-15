@@ -5,6 +5,4 @@ At some point, my intent is to create a Players Handbook, but for now, this will
 
 Use the table of contents on the right hand side to navigate.
 
-As of September 2026, the server is in pre-Alpha. 
-
-At this stage, the E6 pages are what we're focussing on.
+As of September 2026, the server is in pre-Beta. the module is playable but up and down due to regular updates.
